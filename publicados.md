@@ -1557,3 +1557,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXiI3XuRZbyJJueg57sFwuJ6I
 🛒 <a href="https://usfans.com/product/1/1053434480122?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXCAU6Wh7w-Qo0bWo3boVohtZfTsZjE4KXNJPLLDla05YXPTMQTHQYAiha16mCukofNJ2LzjKORpKKt7jO4XMGhhlhHOsSsZjStQAmMYH_zPSZL_lV0JS3xv8aSItrobkzzQoRZH3DilQADw0-EQEakP-E4YcT-EYgxWmmg=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CINTURONES DE PIEL RALPH LAUREN (+13 MODELOS)</i></b>
+💶 <b><i>PRECIO: 6€</i></b>
+🛒 <a href="https://usfans.com/product/3/7891717464?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-axYepH_fkUeaqAwXFIaGyIB_kUIJ2BwdnKnrihuVm-zj9t40_HaKD3sFJpBITZmWjRkisQD0qRS_6Lb6jAX_yVXtE1fYp-PsHjFP2thnbPksLecA_Z_8Pxh53b1XR7rciMlFu5iqUJZJk8dPiMBtX3ZnJToX4a2nZ05VEc=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PRADA SYMBOLE</i></b>
+💶 <b><i>PRECIO: 2€</i></b>
+🛒 <a href="https://usfans.com/product/1/1060856198078?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xV_-PBsdu3wFsdJzcilv4MdSeBt8SDI6Tj1qRivO2lYUCXO27j4UN1w71JA8fWDs6L1PtJZFkIvlDtiyAjDyTEW0PEI7r7DYRXlaudBbdHZlrpqsZ2xQkTH5v-hzy0okAp6PggJ4UU6QVs6GSdlLz3tPgRdsM4=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: BUFANDAS ACNE STUDIOS</i></b>
+💶 <b><i>PRECIO: 44€</i></b>
+🛒 <a href="https://usfans.com/product/3/7314837567?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
