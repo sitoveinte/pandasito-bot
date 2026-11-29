@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUy5sPbJsibQruczyLMm95M77TORBpOPnqEm6qMiAPuD0kZ6MDEPw2KUDi_pu5Nc2BRJGTQqbqOdAGbUwyp6EPpokgKb2rBwqlo30lG9nPSg3E9h70Eka8unwNjE7GTS9NH4DxvHrDk8OyEbENvIStlDteV=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: FIGURAS DE CONSTRUCCIÓN JUJUTSU KAISEN (+8 MODELOS)</i></b>
-💶 <b><i>PRECIO: 1-7€</i></b>
-🛒 <a href="https://usfans.com/product/1/861928813812?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWX9DA-xzs5KvBtg0araAqCdbeaFjqUHsKJIvORt4uGohkYNU7t0znYR-5Hz2PRo3Ui_NL_sSYKSMMpg-MIU-cuqEe7yQ4qpkNSgfHeGDj-Z-wt__6CbHiEE1FW_Gi1D7pD3Oy1iR13HLEIvYzotgYukYvQKY1L=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO JUJUTSU KAISEN (+8 FIGURAS)</i></b>
-💶 <b><i>PRECIO: 1-7€</i></b>
-🛒 <a href="https://usfans.com/product/1/876385578241?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azyKGpzUrtMh0bOmrFWfZzDxMpj4QcV6EGJ4WBI-9A03YV_udjEl-KCG08e411qWxtTz7GHEbqVN5V2caYUPdPBNYfySu9GWzjpi6eEwD-gUCRa99cYUx9wh21Hp5-rdjS0rxGA5sgpb3ozMQF8UrlHaZoS4gTWvLIp=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: RELOJ PLATEADO OAKLEY</i></b>
-💶 <b><i>PRECIO: 20€</i></b>
-🛒 <a href="https://usfans.com/product/1/930164779880?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWI2S2QruUt_Dg-j-sTqr69vt93b7jq0fbyH5tuzzUHZUUGCbhrZYFRP6MMujlKyOR1Bd9cd4kfhKzBLlJOOIeKHd-3M8k8byDIaL8jLkcxErC67B23Qd0hjCsr4z6PSUWswOkt8e2OSN1UKB0tXRJDi6r7cuAJ1d8BunDV=s187-w187-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: RELOJ CHANEL J12 BLANCO</i></b>

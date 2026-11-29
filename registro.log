@@ -1031,3 +1031,11 @@
 2026-11-28T23:14:21 OK message_id=4258: 'FOTO: https://docs.google.com/sheets-images-rt/ADd'
 2026-11-28T23:15:24 No se pudo descargar la foto (HTTP Error 403: Forbidden)
 2026-11-28T23:15:25 OK message_id=4261: 'FOTO: https://lh3.googleusercontent.com/docsubipk/'
+2026-11-29T16:26:41 Mensaje del día: OK message_id=4264
+2026-11-29T16:27:41 No se pudo descargar la foto (HTTP Error 403: Forbidden)
+2026-11-29T16:27:41 Se envía solo el texto
+2026-11-29T16:27:42 OK message_id=4265: 'FOTO: https://lh3.googleusercontent.com/docsubipk/'
+2026-11-29T16:28:47 No se pudo descargar la foto (HTTP Error 403: Forbidden)
+2026-11-29T16:28:49 OK message_id=4266: 'FOTO: https://lh3.googleusercontent.com/docsubipk/'
+2026-11-29T16:29:53 No se pudo descargar la foto (HTTP Error 403: Forbidden)
+2026-11-29T16:29:54 OK message_id=4269: 'FOTO: https://docs.google.com/sheets-images-rt/ADd'
