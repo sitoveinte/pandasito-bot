@@ -1605,3 +1605,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-azyKGpzUrtMh0bOmrFWfZzDxMpj4
 🛒 <a href="https://usfans.com/product/1/930164779880?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWI2S2QruUt_Dg-j-sTqr69vt93b7jq0fbyH5tuzzUHZUUGCbhrZYFRP6MMujlKyOR1Bd9cd4kfhKzBLlJOOIeKHd-3M8k8byDIaL8jLkcxErC67B23Qd0hjCsr4z6PSUWswOkt8e2OSN1UKB0tXRJDi6r7cuAJ1d8BunDV=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: RELOJ CHANEL J12 BLANCO</i></b>
+💶 <b><i>PRECIO: 20€</i></b>
+🛒 <a href="https://usfans.com/product/3/7848132762?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ay8SzTDOfU_X6WAXNE-UBQkaCyzUTmqMzQCR-vLOU3yfE6lv2gslN-6SrhDiycc-3gSegs2XzfKSJ7ApfQKrqT-GZCMPUAteyzApfqxBFc6O6a_ZSAmWohVgSo9d_CaDVgu1XRS6jkkyAFIPXxssSLx_NZrmBAXvTs2N4U=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: RELOJES OAKLEY (+5 COLORES)</i></b>
+💶 <b><i>PRECIO: 13€</i></b>
+🛒 <a href="https://usfans.com/product/1/987312376127?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awCbQgbZim-hPQ8_Zu5-WTwBiRc33OEIUpYjf3s-Nul27RYjEOJnvJ38bKcTceb07t1ZAeW1v073mDcQejeHWbVguuQCtUmVyY1yuhUkSGB2fP7tB1cBQMeCaO3UXOxSo-VDHiag9tBNNWjJX8QnVpdvNwWcb86545N=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: BANDOLERA HERMES (+5 MODELOS)</i></b>
+💶 <b><i>PRECIO: 18€</i></b>
+🛒 <a href="https://usfans.com/product/3/7788144201?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
