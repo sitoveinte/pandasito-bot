@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVhkpccLLdFr6y7n226ndB1roftTPCiLgkBmDHmON3Yf0b2iNZPmVyUM5rRYvqs_a6-ZjJE7VIXgnVqV-rJZMcRyYV5X-d4Kz_wS9ppL0T0HdApF4q-dXMxjb6rPg10tWm0uJO9JNW7HQXJVoNfclblSi47zQwv=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO DEMON SLAYER (+8 FIGURAS)</i></b>
-💶 <b><i>PRECIO: 1-7€</i></b>
-🛒 <a href="https://usfans.com/product/1/826495142150?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWaqGWLpNwE8XS5_HFVxjBhNNKHLv30FocTRyu9gq4WaO6LoAX33YFqV-fZZshNKslvG9IedRVZrmBb7zVorBi8vfNPBTJe31lPIO0cfzkw1r9LUk-DyaCzZS5j1tGXA4YNBb7Q0qzCdYYZbui6GwgIrKGX43iU=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO ONE PIECE (+8 FIGURAS)</i></b>
-💶 <b><i>PRECIO: 1-7€</i></b>
-🛒 <a href="https://usfans.com/product/1/835052061880?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVOyVruYUf_SrAAZBh6mMSqYqsdge3-BihaIlega0ayWqDwsC9-ATczta14KVb6uj0WjPFBfb75GtocRfOKEB9tHtd0zJZPDrUDAQEQSYu5DnpL9_vdqCV-g8Ouzp3y9IAUA7_2NWmUw7qKniy5CWoSRSZ9B3wn=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO ONE PIECE (+40 FIGURAS)</i></b>
-💶 <b><i>PRECIO: 1-2€</i></b>
-🛒 <a href="https://usfans.com/product/1/778327366245?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXkaGUjl0_8LHZTBXzSX_YVChuce0LC7kmAeSDlmez6-6dUc18bdW450l26HTsazfTLytZT2j6--tNKXhKva0_1DA1JS5gRh00Ri8GvVTv2STSJFX5Z3KV4QPk_JNBFwZJQ6ITMKt6CBaOUDJqr6Mb7TdV4kCh9=s187-w187-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO ANIME (+8 FIGURAS)</i></b>
