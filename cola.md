@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXkaGUjl0_8LHZTBXzSX_YVChuce0LC7kmAeSDlmez6-6dUc18bdW450l26HTsazfTLytZT2j6--tNKXhKva0_1DA1JS5gRh00Ri8GvVTv2STSJFX5Z3KV4QPk_JNBFwZJQ6ITMKt6CBaOUDJqr6Mb7TdV4kCh9=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO ANIME (+8 FIGURAS)</i></b>
-💶 <b><i>PRECIO: 1-6€</i></b>
-🛒 <a href="https://usfans.com/product/1/1069632335207?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUCTvAcwfC4iAc57MJic7NBlcUF0zc7rSFE1H02853D2avi2Fc96aK4nSt_jWszB8XdplIs0SsqBjHVQLqEylsO8lmibrJOzhUpSzHqTgoDqubHDDqgj5oOuh5PqNggioRb8UX-Uhhdlu_V_wjMJ_rbhBQ=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO ANIME (+6 FIGURAS)</i></b>
-💶 <b><i>PRECIO: 0,5-3€</i></b>
-🛒 <a href="https://usfans.com/product/1/847256501031?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVkbgcf4AIG2VnTxLXro34gyoEcJ6e3s8ehhHDHrpxvbYwwkeCRc73QreciljYeLBAdrPZJdiK6zkyqkq6rELvLCzzgbZ2fLH42Lwkd6rTq3nK98277qgSOEKcy5LNPpbLt2OHjok04M773lzs7bdc1obT7XZIg=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO FÚTBOL MUNDIAL (+25 FIGURAS)</i></b>
-💶 <b><i>PRECIO: 1-3€</i></b>
-🛒 <a href="https://usfans.com/product/1/1063593367673?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUCvnb9O5Udiwd1eRYKBhi6H57z8qrU6kR3_XdQf1Kivr-Iv45v34nHihhzA_E1cOvJUuHJzSdF2ChHQ4OEd-keFVu2bHQrMSORE4sVjJTNE9D-m3--izlKmkkORLwQVGi9469AXLG82nggzYxK-azoy6UROOg=s174-w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO SUPERHÉROES (+8 FIGURAS)</i></b>
