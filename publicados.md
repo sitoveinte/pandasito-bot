@@ -1677,3 +1677,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVkbgcf4AIG2VnTxLXro34gyo
 🛒 <a href="https://usfans.com/product/1/1063593367673?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUCvnb9O5Udiwd1eRYKBhi6H57z8qrU6kR3_XdQf1Kivr-Iv45v34nHihhzA_E1cOvJUuHJzSdF2ChHQ4OEd-keFVu2bHQrMSORE4sVjJTNE9D-m3--izlKmkkORLwQVGi9469AXLG82nggzYxK-azoy6UROOg=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO SUPERHÉROES (+8 FIGURAS)</i></b>
+💶 <b><i>PRECIO: 0,4-3€</i></b>
+🛒 <a href="https://usfans.com/product/1/863627022453?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUnev4V3coQSzMQf5SGWy1IrKZ4DQvctayJ-IKRLUFw-VfFu8brqGcWNozzqF4RzGBc7nBZ2NCsxYbyIx8Yg4e9IYy2NWBX0I2GPGxUYVO6Dj1_CeZ8-Lm0i-L10y_tVOIS_935PFlz35JdqFrMaK8kiSaKmuO1=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: VITRINA PARA FIGURAS LEGO</i></b>
+💶 <b><i>PRECIO: 0€</i></b>
+🛒 <a href="https://usfans.com/product/1/782450082207?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xX5m0rP_XaWc0gSTB5eTwCH7C3shJnFsWn6Tku13I88oyjsJrA1BlKkPh-x7Yd9bmOeGDIMLhDgNtROA5R0CJVklk-D8QHVgRAj-Jtp5ZgO_HrWrmGEaJcxgIHTzFFypjEUmFNh5mfVAi6X8axwb9SejT7o8Ok=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: LEGO ONE PIECE ZORO (+4 FIGURAS)</i></b>
+💶 <b><i>PRECIO: 1-2€</i></b>
+🛒 <a href="https://usfans.com/product/1/860542068869?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
