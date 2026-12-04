@@ -1701,3 +1701,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xX5m0rP_XaWc0gSTB5eTwCH7C
 🛒 <a href="https://usfans.com/product/1/860542068869?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayfQh0ZPIJKxx4BMLirrHwgbN-MIH4aJZjZZAHx12Oiy7tX6qqaY3GS-QMuOAoeol5Cm6FiHXeKhcQOmwV1QYpcFyJ5Tj6LJpFAhM5yRs1vkKC_bMJ_l085-5G0nM4OWz2V3hQ1cf-smtgGgOD1GugBkPE6X_GnBFJT=w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES CORTOS STUSSY (+20 MODELOS)</i></b>
+💶 <b><i>PRECIO: 7€</i></b>
+🛒 <a href="https://usfans.com/product/1/925650244125?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awg8EORwBpKGE1boF3_fahvIJRR2Am0YM4CerRwLDVjoMoZGWAwvBjwDF7contIu2m87SmRRjl2MyzKwyFOM_wnXp4QnEVRjlaB8EmoCnXgmTDeXRPqNKXHocX5m7dL1d1cECUp6Yfl4KaaFp6IHVtn-vO3onlzp6kTHxQ=w187-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SHORTS ERIC EMMANUELE +30 MODELOS</i></b>
+💶 <b><i>PRECIO: 9€</i></b>
+🛒 <a href="https://usfans.com/product/1/992372635875?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-axxRaBTdqdQ3urwdzXeTHLlkpp2flBvOSGsvDOQCD2NWs6OapEAeIleXBY4U-8ZkVIVliAkXKiVI-r-m2a6ziLmIzX8Vsg8s3VKbPijZ-AHxmjTT5hlJNYyH3Tq9Dxkphya4nH0oZhUdeNso8G_XLenst5mZAzOQten_Fo=w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES NIKE TECH CORTOS (+4 MODELOS)</i></b>
+💶 <b><i>PRECIO: 9€</i></b>
+🛒 <a href="https://usfans.com/product/1/1056808650736?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
