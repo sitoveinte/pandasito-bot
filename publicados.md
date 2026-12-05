@@ -1725,3 +1725,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-axxRaBTdqdQ3urwdzXeTHLlkpp2f
 🛒 <a href="https://usfans.com/product/1/1056808650736?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-azGWPVdlQlMjDiMU-gI1m9Oq3eHXMjyLt395rGGrZlckglRn6EezlH5bsvv2gDYdnzA2hvFtrDxKrtbsKag9h1fdA1yVT87ocLcqAZlOjDOrHCC1wAFfJFN5CiXDIqFFLrNCYKfiafLG6HaL1VgiXSHaS0RGto3d1v5=w187-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES SP5DER &amp; SYNA WORLD (+20 MODELOS)</i></b>
+💶 <b><i>PRECIO: 9€-11€</i></b>
+🛒 <a href="https://usfans.com/product/1/895731912011?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-aw1In9U-A02wgVloZzWJTT8BHb4xGossXlRuvcTzfaaJh09VqVRmpOHlIjfWCK1rjCGilY0_0BHIVt3HD2M2qS2bOBYCb8Di7yR_J7uJLNrcK1pfdVD5vSBy3fcDbljrquphwtYTWEseiD5bcPcG8r7lBAlfdTd_75lQ0w=w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES BAGGY CORTEIZ +2 COLORES</i></b>
+💶 <b><i>PRECIO: 12€</i></b>
+🛒 <a href="https://usfans.com/product/1/974109976769?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-aymO9h6vt-QKq3V6GM6lb9VaVf8ZRqcfgPdhSx4fq01XrGnrNUYV7mbY8wJ1Y3MXWNlPWnGp209SP_2R2vfjsl1QoZzZG4oDgkczUJygHIOrANEvin2ClrSKd_X5cTcjtOgmU6LnvI-mMDZ6E6FUv0Cf9Z86DpqFexJ11w=w187-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES CORTOS ESSENTIALS +20 MODELOS</i></b>
+💶 <b><i>PRECIO: 9€</i></b>
+🛒 <a href="https://usfans.com/product/1/1029368300113?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
