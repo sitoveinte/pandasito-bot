@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azzlh_ogmb74jxJkoPCJzWfyzrnlmcpvyjZOpUk_o-EBITuW2JO2vTyO-JIvMervFZ15J0SAfNFc0DWKCBZ3NzC5zmhoWFvMcXcifSRloDmFY-uaVi7INhKoH8gKUPrugIcG2hKOwcTRos_qT3wjDuyWF8rhXo4x4cV5ag=w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES TRACK BAGGY ACG NIKE +2 COLORES</i></b>
-💶 <b><i>PRECIO: 19€</i></b>
-🛒 <a href="https://usfans.com/product/1/981596900669?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azuKttFhEoCeITZluKotr8fVDAVQbB7r5gP8e0ebw16-WSl5El5cV_ybPCaPuvZkDbQrAQKRTJfYIPCyWXnQA-LfeObYeK44AEqxpkwsgYHTu8qy_RhEkMzI5_GzdaWr0fKxA4DvuxXnXhlr8EkS-DDNqQLtqCIzt9a=w187-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: BAÑADORES LACOSTE (+10 COLORES)</i></b>
-💶 <b><i>PRECIO: 5€</i></b>
-🛒 <a href="https://usfans.com/product/1/1040386264302?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-axhdJJs8SXBlOiCYlZthtvEhhW0F8rq6wgCnem7EHuORvVHFKbv-BDtyZTwVM4pIpoLJUoMQU9HIJBBjbhdrXQG-y2E87fQmb9zNtcGzcZiq_q7G0rBJVONLCOuGAkM64cr46sQ7E11OoRepbNtWZQ-klURcEfCTZ5ktfs=w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES CORTOS EVISU +20 MODELOS</i></b>
-💶 <b><i>PRECIO: 16€</i></b>
-🛒 <a href="https://usfans.com/product/1/1055933644748?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-awAnY9lhUnCHS6NuS8MFJaWnREYVgslY51XO9_62I4AIAfcjFv3UC_aMI71GfeU6I_yYJL6E-Rbf4xR-mT_wLuONjnOERRinFHdvQb698ZqN1QwWaRetWEyEVTkHbAF4ADcxjLH09Oy4pIRxgl9dFKAQzQ-zUhlq1srvio=w187-h140
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES VAQUEROS CORTOS EVISU</i></b>
