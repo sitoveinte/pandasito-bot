@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-awAnY9lhUnCHS6NuS8MFJaWnREYVgslY51XO9_62I4AIAfcjFv3UC_aMI71GfeU6I_yYJL6E-Rbf4xR-mT_wLuONjnOERRinFHdvQb698ZqN1QwWaRetWEyEVTkHbAF4ADcxjLH09Oy4pIRxgl9dFKAQzQ-zUhlq1srvio=w187-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES VAQUEROS CORTOS EVISU</i></b>
-💶 <b><i>PRECIO: 16€</i></b>
-🛒 <a href="https://usfans.com/product/1/811675357866?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azTqYmpKX2szvEWzVslTk1wHd-NdmJAv3564KcS0tO57LCBQz_whEtMS4-vZRlJuVWxb7bmj47RCBIVdkuPoa_dqUpkq4ctsH89peIQVuH6hg6s61dzEwAZAm1BzPwOXqaJQlwy1wdasSFrFIuaoJSn4Xj-cwFxp6zVks4=w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES YOUNGLA X AOT</i></b>
-💶 <b><i>PRECIO: 9€</i></b>
-🛒 <a href="https://usfans.com/product/1/838296040045?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-awxg0-5JgVABiSB7DX2S8uT3IChj86i-0MFx-QUPSRzf73elk8velS3_gi3r2tYXFmFhbj5R48ES44G7I69ovKYocicaMtLnSiFCN38YXEIrtifMKVB-k1YxSU4qvjmv-7_LLhDhw76YH_K1HDLg6eNjbCDbMZ8D_XE=w187-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES MERTRA</i></b>
-💶 <b><i>PRECIO: 14€</i></b>
-🛒 <a href="https://usfans.com/product/1/983860343237?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-azCFB-Y6z1qVW9X5IbH1qKV3vE3dVNMR6M45TqPAv00GmHUu5dmMmANTzCjDtE2sjq5CpQby8eVRIuV7xUA13QzRqT3ZutXMP29yt5AIEshqBg01A3kULrKPivUA2YCyvW8PrG3TYt8NQ3QqwJIm2I7FRRzhMteYcX0=w174-h140
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES YOUNGLA X SUPERHEROES</i></b>
