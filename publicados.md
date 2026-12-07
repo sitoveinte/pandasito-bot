@@ -1797,3 +1797,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-awxg0-5JgVABiSB7DX2S8uT3IChj
 🛒 <a href="https://usfans.com/product/1/983860343237?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-azCFB-Y6z1qVW9X5IbH1qKV3vE3dVNMR6M45TqPAv00GmHUu5dmMmANTzCjDtE2sjq5CpQby8eVRIuV7xUA13QzRqT3ZutXMP29yt5AIEshqBg01A3kULrKPivUA2YCyvW8PrG3TYt8NQ3QqwJIm2I7FRRzhMteYcX0=w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES YOUNGLA X SUPERHEROES</i></b>
+💶 <b><i>PRECIO: 11€</i></b>
+🛒 <a href="https://usfans.com/product/3/7812777792?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUw2FfI7fcDIx7Ui3Hln6a-4mwxIdeJvrheHFEcn7lmpPK59SmCBe776qa4YUGIFh_xgS6XkYTzH6hH5B5khvbYNG--rj4WpIsoRAFSkjQ13AMhF0MX1OCPEJKWPVYmQWBeRnnGwKdaTNXOU0Y9BtxGhVNEQe3oEjyINpE=s187-w187-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES DE CHÁNDAL RECTOS BORDADOS (+4 COLORES)</i></b>
+💶 <b><i>PRECIO: 20€</i></b>
+🛒 <a href="https://usfans.com/product/1/912686314198?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-aw04I7JqbblyPqMIBVbIZmRyae0J4hKutSMpspZ4-8NPUOo1NA_VIIiPrne4lSBpOFmZTTLqFxAw61j7iZAuuUplyQTkjTbP1WpPjCQ5z3fgbV2a6ut7c6TVHCuokHZk_raE9Mug31WtAmnEHbiAfELNbVuNVezgCIQm3Y=w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES BAGGY CHÁNDAL STONE ISLAND</i></b>
+💶 <b><i>PRECIO: 13€</i></b>
+🛒 <a href="https://usfans.com/product/1/1072221784390?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
