@@ -1821,3 +1821,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-aw04I7JqbblyPqMIBVbIZmRyae0J
 🛒 <a href="https://usfans.com/product/1/1072221784390?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awZtDhgo6L9QL_jqM1EHvQ-ejrrZkIC32V00q4E2f-IK9iz_dhstwk9I0gdKnNppLQMzzWr3Z7lKOKFEJYHjbiM5iGHI3JtAsWKNil_ziZg50SAOiXfgEqq5FmAmpKOec4Y1rh9-FwDDI8siSRkubHovM4Yh_Q720xGdlg=w187-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES CHÁNDAL CORTOS EVISU +2 MODELOS</i></b>
+💶 <b><i>PRECIO: 11€</i></b>
+🛒 <a href="https://usfans.com/product/1/985923528835?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-axZoCbt7sYWKp2dywax8iH97Ssai-_ZetSZot8jB3C3zzOUJZ7VkP4RmqsL-ols3N-YTlK9jygC4q8JM2s7-EGeN0XIDPP1wHvApm2Yigg-_IOr3z_qqfs0xxc5wSQMyIwUzVGzRt0qAVPSjSzdRXlyQPR_D8MIA0Cbpws=w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES CORTOS STONE ISLAND</i></b>
+💶 <b><i>PRECIO: 9€</i></b>
+🛒 <a href="https://usfans.com/product/1/1044062202852?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awOejvCPoxqGpZ0vVEO_xZK_pI138ekf7iFAMIFympIYaIFrYmVMl0rBAVwHm4WHeHVeElwFEu7NymZ56BSb31UXOlGGuQI2G5hDJ7bo20iOvXQfrDeJzruFM0loTe7-ALZJ0bJCOBuwj1eKmuvOABPKvXhhT7_oGwK=w187-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES CARGO STONE ISLAND CARGOHOSE GHOST</i></b>
+💶 <b><i>PRECIO: 21€</i></b>
+🛒 <a href="https://usfans.com/product/1/1070502223696?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
