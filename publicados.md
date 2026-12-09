@@ -1845,3 +1845,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-awOejvCPoxqGpZ0vVEO_xZK_pI13
 🛒 <a href="https://usfans.com/product/1/1070502223696?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWxa9sbuAelXlC48amkufPIXEZHZx_mUi3zSlJx2pcu5d8zlrBMQopX3UUfYPtzslsA8aQCsdqbdforems3vHF42glOdQe5euUM5uB-tIkbK1yG-WdamGpGoN-jgiIWmFnpy0B9vbUD4DpvLg4z48YaweSuhcmbmsA0u3t4=s174-w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS ERD CON GRÁFICO</i></b>
+💶 <b><i>PRECIO: 32-43€</i></b>
+🛒 <a href="https://usfans.com/product/3/7653206148?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUXBXBmY3xuQqzzmXN-o5c29x9mzLtJzpHO_Z08ogSkS7fNYKqs1PQ1ZPr-SZPAfsXbiIv6jmsBhG-Z51I2WXGTP7W6eAz7ozGXguv9C06_o-mHy357vqKRNC41jzTywizUOcYBnCLPbHwieeeiXMN5HvtyIXgRuCZFbZik=s187-w187-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS RECTOS CON PARCHES DE LEOPARDO (+3 MODELOS)</i></b>
+💶 <b><i>PRECIO: 29-33€</i></b>
+🛒 <a href="https://usfans.com/product/3/7884996582?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU7dIk0df-8AcZixyJVTio9JZe5oYf8Xsn9y-1qVsTwhoe_vQ-s6UsiR3SbpFsXCLTY7UGfDEZXvGJni6WKeWS30tvu88n9dyRABIyT15Q1cNAhhOg2MQV4xQX16DZXf5NLHUy_h1aiqM35pZtpiRwbKP3nEkBiDTbkPfyDusQ=s174-w174-h140
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS ANCHOS ACNE STUDIOS PINTADOS A MANO (+40 MODELOS)</i></b>
+💶 <b><i>PRECIO: 22-34€</i></b>
+🛒 <a href="https://usfans.com/product/3/7872035019?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰

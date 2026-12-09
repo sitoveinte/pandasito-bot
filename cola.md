@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWxa9sbuAelXlC48amkufPIXEZHZx_mUi3zSlJx2pcu5d8zlrBMQopX3UUfYPtzslsA8aQCsdqbdforems3vHF42glOdQe5euUM5uB-tIkbK1yG-WdamGpGoN-jgiIWmFnpy0B9vbUD4DpvLg4z48YaweSuhcmbmsA0u3t4=s174-w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS ERD CON GRÁFICO</i></b>
-💶 <b><i>PRECIO: 32-43€</i></b>
-🛒 <a href="https://usfans.com/product/3/7653206148?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUXBXBmY3xuQqzzmXN-o5c29x9mzLtJzpHO_Z08ogSkS7fNYKqs1PQ1ZPr-SZPAfsXbiIv6jmsBhG-Z51I2WXGTP7W6eAz7ozGXguv9C06_o-mHy357vqKRNC41jzTywizUOcYBnCLPbHwieeeiXMN5HvtyIXgRuCZFbZik=s187-w187-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS RECTOS CON PARCHES DE LEOPARDO (+3 MODELOS)</i></b>
-💶 <b><i>PRECIO: 29-33€</i></b>
-🛒 <a href="https://usfans.com/product/3/7884996582?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU7dIk0df-8AcZixyJVTio9JZe5oYf8Xsn9y-1qVsTwhoe_vQ-s6UsiR3SbpFsXCLTY7UGfDEZXvGJni6WKeWS30tvu88n9dyRABIyT15Q1cNAhhOg2MQV4xQX16DZXf5NLHUy_h1aiqM35pZtpiRwbKP3nEkBiDTbkPfyDusQ=s174-w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS ANCHOS ACNE STUDIOS PINTADOS A MANO (+40 MODELOS)</i></b>
-💶 <b><i>PRECIO: 22-34€</i></b>
-🛒 <a href="https://usfans.com/product/3/7872035019?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayLU2uHOUndmXWYvAjpEmG34iQbBeR_MY1QDac4f9WJCTUYJrYLTDTnTF3ZCVaiP7vjGP8pZE2V4fiZXxPxx3V791bq1ibL0kh6zJC7LQHwtY5EkTHpN6ZJqbLAIfpeq2x5MGuiCYCJG04hK1C2XmaJic8njLm3QH0s86Y=w187-h140
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: BOOTCUT MENES</i></b>
