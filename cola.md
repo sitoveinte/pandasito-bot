@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayLU2uHOUndmXWYvAjpEmG34iQbBeR_MY1QDac4f9WJCTUYJrYLTDTnTF3ZCVaiP7vjGP8pZE2V4fiZXxPxx3V791bq1ibL0kh6zJC7LQHwtY5EkTHpN6ZJqbLAIfpeq2x5MGuiCYCJG04hK1C2XmaJic8njLm3QH0s86Y=w187-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: BOOTCUT MENES</i></b>
-💶 <b><i>PRECIO: 41€</i></b>
-🛒 <a href="https://usfans.com/product/3/7875772033?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUJvIhq8IIfnI9aFOKVDUtr39rurSmDhz6P2k4dOkSGT6QbDqLcoTJTPmAwyLeFRgj4Lzg9TNPmmLy4yToLWUEATQ2G1Xq-9QYu4ebe_F8QThWpNcMkbAEkS2J4mgQsInK5SX5q_IlQTv5C1IpukxygYEy3thzH=s174-w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS LEVI&#x27;S 517</i></b>
-💶 <b><i>PRECIO: 18€</i></b>
-🛒 <a href="https://usfans.com/product/2/JgwxZX2m616S48FddITeJgfs1pHRkQReuTS_7021hoqnCbvuZBWtGA?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVrrWgkTBp_LVPp6s4opQ0Tl0W4Tvhg2VnAhdVadjrDZLum_6z2nzOS8M-T0ZuGcrux6NiN8dVbfMvUzkHrbrufiQ35x_rcM7USc6e5AlJcUULo8ExdelbMgDS2DZQosJoeiF8SqQSux1lZJypiIf753y1GKmWU=s187-w187-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS DESGASTADOS CON ROTOS (+50 MODELOS)</i></b>
-💶 <b><i>PRECIO: 12-19€</i></b>
-🛒 <a href="https://usfans.com/product/1/1060284561196?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-awMQtE0rnL7YChkS9NBcgzmk6-PPkkDA7N-NodTVlALNJx4uKnZfYWs9n1zN20FkmSLf5yw0h5ZonYXIxXiy8k9UAL6TPRQKtGHc9wi1hctFGIa7vfWNCusis-zQnJkB5m8FUza1a0pUab9vVxzmjgcpcFO94KXK0Id=w174-h140
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES UTILITY CARHARTT</i></b>
