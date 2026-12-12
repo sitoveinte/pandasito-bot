@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-awMQtE0rnL7YChkS9NBcgzmk6-PPkkDA7N-NodTVlALNJx4uKnZfYWs9n1zN20FkmSLf5yw0h5ZonYXIxXiy8k9UAL6TPRQKtGHc9wi1hctFGIa7vfWNCusis-zQnJkB5m8FUza1a0pUab9vVxzmjgcpcFO94KXK0Id=w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES UTILITY CARHARTT</i></b>
-💶 <b><i>PRECIO: 22€</i></b>
-🛒 <a href="https://usfans.com/product/3/7805162800?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUAL5kokrFX8-lvChwdsR8jmEXwOdrTibqnpKMKkL8mFjWGiyeujImB3Ywah1F-gMNRn_YLUZjw6dsk-CzwqviNF3_6eKG8Py5OqkQFI9wqIg9aM5KwxOj_VxYqesHgMs2IxudOfT_kcxs1yni_8UEqrURoDT0=s187-w187-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: VAQUEROS ANCHOS VESCARTES BORDADOS (+12 MODELOS)</i></b>
-💶 <b><i>PRECIO: 10-20€</i></b>
-🛒 <a href="https://usfans.com/product/1/972146690382?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU6OUY_Msb2jqNKEKS87pjvbH9PWgbD_nWtf5JrhMNgSyBROHnWYfXqFvbE50fCqqnfsgJqAKuGsyaIpJVFTRGz7w4GRjDLvZcVoGn4HuLnUIZQF2AS61-NCwSOugp0zcoNDQ5P3N4FhSIBIfhZQTjpJW2D0I6jwzhkqxgXOrg=s174-w174-h140
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: PANTALONES VAQUEROS CORTOS BOTTEGA VENETA</i></b>
-💶 <b><i>PRECIO: 9€</i></b>
-🛒 <a href="https://usfans.com/product/3/7881831083?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax8njPA-S-Z0Ng742tTGt-sloqCFR513SSwXG86D-YxhLlIRNuF8nK8atkgHgkdIe4Cu8iXIH6BT3-4QTSTo_HkUsbrhrlXBWPGDsFJPGUQEr1cxb2x15F6uRHvPWDFB8qnJpjQdCusCd8Hjw2cBNdymZt38C6A-JI6=w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES OFFWHITE (+10 MODELOS)</i></b>
