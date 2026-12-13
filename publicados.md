@@ -1917,3 +1917,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU6OUY_Msb2jqNKEKS87pjvbH
 🛒 <a href="https://usfans.com/product/3/7881831083?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax8njPA-S-Z0Ng742tTGt-sloqCFR513SSwXG86D-YxhLlIRNuF8nK8atkgHgkdIe4Cu8iXIH6BT3-4QTSTo_HkUsbrhrlXBWPGDsFJPGUQEr1cxb2x15F6uRHvPWDFB8qnJpjQdCusCd8Hjw2cBNdymZt38C6A-JI6=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES OFFWHITE (+10 MODELOS)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/989071921807?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayj5OpVujcud_szYlKcearhXknnc15iDSilB4csO1329Oe9_QudS9fqztdAUAKcLuGj4IaizbnGXa8TaUFd5_0p2sLrQvnTgry9nGWYBTC6Q6fLWksFJOu7k1yVobAiXGZa2Lj2eLE1TM6j12ZKkE2vD-1EQb95RRFmCRw=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS OFFWHITE (+40 MODELOS)</i></b>
+💶 <b><i>PRECIO: 9$</i></b>
+🛒 <a href="https://usfans.com/product/1/960119533487?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax7voyeXnoA8WA3nyIl_U8Na_VS5YCWfspCD0jkZ8CM-U9-Ql1fIIZC58qIjiKViyhCq6g3SwQgmj15n7FbXQpGkvvs0i7Gl9t_nHB8sJjE-gtl49Exp7BN7o8tio136maj0VGEbABUxs34lkK4XFutcyRy2tcT0L8DdU8=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CORTEIZ (+2MODELOS)</i></b>
+💶 <b><i>PRECIO: 10€</i></b>
+🛒 <a href="https://usfans.com/product/1/865563627111?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
