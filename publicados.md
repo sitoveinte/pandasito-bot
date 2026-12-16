@@ -1941,3 +1941,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax7voyeXnoA8WA3nyIl_U8Na_VS5
 🛒 <a href="https://usfans.com/product/1/865563627111?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awd966maGdBIhPGo22fQRvs_lJ8dxuNoxPfg72ABGLiVUoJcij9Kik2jrz797iH9NWVn8njz_ez6GkQ2xkWIe93xieFkw9QIkGyCEZBPL-jiXrshjIWcG68rbhDDmxszTFYpDlje8Q3t72ISfJXy7ucSDbfEP0AkPRP=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES COLE BUXTON (+5 MODELOS)</i></b>
+💶 <b><i>PRECIO: 22$</i></b>
+🛒 <a href="https://usfans.com/product/1/849689775966?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-azn89Eo3hEfkEPD1D48Gs-mueU_fbLON_y23RmRjGtPziI8dsLv-G4rvYkIuFAK552d0xKltTEFAnYiuc5TwA7UAYAcIS95XInLHLHzT6Awpqgfw5zEC0qgujGmZfRt08hoFYUCpVe2D5uUkS263nYzDNbhD4o4IaSwzR8=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES Y SUDADERAS REPRESENT (+30 MODELOS)</i></b>
+💶 <b><i>PRECIO: 20-25€</i></b>
+🛒 <a href="https://usfans.com/product/1/909572987263?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax5Da0M1-cjGqXxHSrS-eb-bXsQeX3gbUS55ohND8EQUZMAFyAU2uJYymEZIzdFVq7BldQWVtai_lcwKogGl_hjDD6PWfMVgLaXiPAI-LDD-300Elb01RTjJAOZXxHelhx6AkoN8q6V1HjxNMNbKpSB_sfrQf9QwHpCiUo=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CASABLANCA (+20 MODELOS)</i></b>
+💶 <b><i>PRECIO: 20€</i></b>
+🛒 <a href="https://usfans.com/product/1/967056180027?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
