@@ -1989,3 +1989,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-axzusROtY5DfWbm6FFjOpKUiG8xj
 🛒 <a href="https://usfans.com/product/1/987315719521?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-axIixiDm7DZEKygBpYtj6S_6XWklOIU_-c0kNQw9SSrQYRr00wO2LJdF3gQzNN0XB0nabQKDBvxLBi6WlhCwp36VXkccycSIFmmUsD73cmeAyXKVG6UJA0R_tKAk46IPsq9oPao2VH1RpK2hA1fiHzJWtadDvdbe6fGKUs=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETAS FINAS NORTH FACE (+3 COLORES)</i></b>
+💶 <b><i>PRECIO: 8€</i></b>
+🛒 <a href="https://usfans.com/product/1/917575436707?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-azpc5A8wGgalovZA5MRUrwFlCVYhcZdmkyuGF_jt3-1eR0saEAT3qrP9-H8wFcN71a457muyPKod_8Og5V9omj8pIKm39n0dIee-YlmC9vI3ou1VKn5BV9SDqufqrhtRyVW5kkzXBQUUfRD3U4EAVT7tQjmCxDfhNWCJbU=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA BÁSICA CARHARTT +2 COLORES</i></b>
+💶 <b><i>PRECIO: 14€</i></b>
+🛒 <a href="https://usfans.com/product/1/972322440707?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUwg_7wbLwy-r_zO1_DLv6YrknbAdZzKNKe3k74PZ8IyldMeEtvXV_tWAOiDFqYeLdH9TC0U_85CPvh4wh9-_N79kYrNlL_YH_qUZ4iq_ZiXBBbJVttTXdGZxKWSQwJ7ULiE44WNKXm_q0EgL2LzRdAQoDZSzk=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES EME STUDIOS (+7 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1082220039046?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
