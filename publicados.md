@@ -1965,3 +1965,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax5Da0M1-cjGqXxHSrS-eb-bXsQe
 🛒 <a href="https://usfans.com/product/1/967056180027?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayeycArPh6Akp0W0zKrltFs_VcDEZQqwAJ8BogtE5hDSifrAAqmuJIiOaqgfneQIiClfFZb9zYleCosnJ9l0zcRYG0CKdTBa0WDDWIz_pPwn0aM64JmBAqyif41Xln9CHduFzkjT7XAsu0H38JZ97gsawVkXUx_N2Xn=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CALVIN KLEIN (+3 MODELOS)</i></b>
+💶 <b><i>PRECIO: 14€</i></b>
+🛒 <a href="https://usfans.com/product/1/983649999356?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayW9HGkpDHxURmPniD8HX4F46kFpcokCmEKa6lxw_F6bkMmcwgnEBaUfnZSF95EpqDipl9SbfnpD4ObCEW9_NTtMsEnh8J7uZEXEIzVZLHaY39rBJxzOupYppF1yKFBrERGx0yGoFGBTNUhEFJWMbCCci-ujWOPdyEHBk0=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA NIKE</i></b>
+💶 <b><i>PRECIO: 11€</i></b>
+🛒 <a href="https://usfans.com/product/1/891568607644?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-axzusROtY5DfWbm6FFjOpKUiG8xj2u2Y1Z2QWuqUtjz5-4wXYZFPXqjXvvbjo5AR9tCKX1UQsAJ4S5ebSKY0RnAN6MMnLkIoXFVSrAXPmnf5eDxS8rEE6JqUrswCEP0gMa_h8aitgn-LyDRcK4xKrh3xhcIbAIY10Xl=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERA DE ALGODÓN STUSSY BÁSICA +5 COLORES</i></b>
+💶 <b><i>PRECIO: 13€</i></b>
+🛒 <a href="https://usfans.com/product/1/987315719521?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
