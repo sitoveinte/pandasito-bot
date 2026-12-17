@@ -2013,3 +2013,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUwg_7wbLwy-r_zO1_DLv6Yrk
 🛒 <a href="https://usfans.com/product/1/1082220039046?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-azb6Qm89dyusVzVGzuDWMNzzND2NycZ6Hh4XOZo7lfVgVacYmuCfvdu0dwqTUqgUN8UgVKvubS-UQldqc0FdsREy4IMEAeOpgpC_fN8mYWjkV3y46lHW13FL8dofMf7_j4taRoWjm0dw5sPfo2hYrpnLNcyXswwyUJRqHI=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA CK +2 COLORES</i></b>
+💶 <b><i>PRECIO: 22€</i></b>
+🛒 <a href="https://usfans.com/product/1/988013112202?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-axdj__Srv9ocJMhmusaE6wmaIh-y5ZlUpd0m2iPcEe6GQNvqjzHtt2ZUK0DnUJtGDOz-ZIYcsU10KTWeimHzIQhAIg6jwDE7DsiDgGhYyK5UCYaxx_cp3vdoVQ6mTY4aqQ1MEnABPmn_LoMJC6UEl6rtzrctC5Nwe4BWa8=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS STUSSY +30 MODELOS</i></b>
+💶 <b><i>PRECIO: 11€</i></b>
+🛒 <a href="https://usfans.com/product/1/990436588705?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayR5Qhr_pCgHOdPqH68iAY22ysv5aM793YohRbp8gZLuicQbN26ZGtv3Ye0dQhE_vVPbwllTkfjQobYhU6V-ri5cRVcb76WD3D9pfQbRqOS5PJFAuon4ODYIdfyW4SrZp3oZG8JHFJM1Y5eN2I_raK8RSydG1nxyLNo=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA RALPH LAUREN +3 COLORES</i></b>
+💶 <b><i>PRECIO: 24€</i></b>
+🛒 <a href="https://usfans.com/product/3/7760931468?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
