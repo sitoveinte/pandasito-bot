@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXtZ8NSnCXXO6RWUoEJR-wFzfMdUzQBgdw6H_8DS5BqRQnmrQn-efumuw1VQ52vFNahr89GkugLXENAxj6tgAe7ftw9FRQWXNjG_bTCl2zEv-Ync7zST1K6_0z7_upOVQsD3slVHPzmRYFoBVLXFPmslzDAceQ=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES COLD CULTURE ALGODÓN (+8 COLORES)</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/1/1082799042108?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azz9Ykw6FP8arphP5F9OtZYHMtDnQf_5U_Utvg5623J3Nz7qqlqYnPrngN12FYr6cGWr3EHzf8xrk4OIAOLiG8uiY9mo9BLzRaUM6FfCl5TpD4YlTVX_Ze_9sJC7BJAhXKRUS93kHfSdT3xnWRRjm1dlaMzAd28aEuCQYM=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA STONE ISLAND +4 COLORES</i></b>
-💶 <b><i>PRECIO: 22€</i></b>
-🛒 <a href="https://usfans.com/product/1/1069510699512?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azFoB4gsrabxujl0sB-WfSM_Tz2N3_3E7_B8tOORYy5xxDA-woNrPl5O1_xiU_wme5b0C9wJf-0koqyDYQB39JWXK09hK_csp7Vli10H_hchZ-oDgiwIfrS53IWC7VBPgaARrgMQib3MR6GYKPE9c0KcH3ddDYqc8Sa=w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA TECNHIQUE LACOSTE+2 COLORES</i></b>
-💶 <b><i>PRECIO: 32€</i></b>
-🛒 <a href="https://usfans.com/product/1/976648497807?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-axttCUpYi6YoEJP5JKNUyi0LrjXGtIt3YBcXZa9Iz7svZ8lT42BMm_4Yg6ZrhYqLzX_VKctGks98DwcQoqO4cY0G5_mTLdZcqTgI7NN01mip-rIicO8NZb83fLD3WHai_TG9UT2tKMqtdUnH_wHZTJ2wBr5eiqQDGjaP-k=w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CP COMPANY</i></b>
