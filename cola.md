@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-axZa2UwFpFWjfs_yuGWNnvjTCjjNn5UvGGMfR0qu8_-Et91BzURaFBL_ULU3pnghQtwrQzPbLWx7y0jFq6AOlNiTRs91a_HJTHt6B4KXGCcbdouSVCOJQ6WiKRHZRBJcchZN6ayV-GSKAkF6dYRCNYD7cr28mS3POme=w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS MERTRA</i></b>
-💶 <b><i>PRECIO: 16€</i></b>
-🛒 <a href="https://usfans.com/product/1/983860343237?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXSDvYb7a_wKlkmCYbjKi_Z33upuw1MHSzo-klra8X0-d7afQwSUBqXtRAf1GtsXgzxL0XhgEIhiBry4k3fJdE-6kXG4dpCzapL_prnD5tACQh9SazKFwnfxG93COusA8bZsti92-WpO7b9OKVvTVLBTkeP_7T_kfUQVDy4dA=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES DE PUNTO MOHAIR</i></b>
-💶 <b><i>PRECIO: 32€</i></b>
-🛒 <a href="https://usfans.com/product/3/7857214503?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azoSFc0L93DaXYjQwWfXK_EyH7YluBpbO8b2_9RRH0LY7Kmxt_6NFrwszct_ZQlZ-sq7bGqtx6t_Af5M-SErKGSwLnz5HxpyFPospBcAZPTKIKsicuW0ENWM4MLkCwH4xbuPNU2cjbQxVkQV1oigd8DWbbebUch9sEI=w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CP COMPANY</i></b>
-💶 <b><i>PRECIO: 11€</i></b>
-🛒 <a href="https://usfans.com/product/1/1043405745016?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUkPzv21zuIBwZEjpaRidn7fwhWBboAJvid8okRvcoJ5QaekipsbAskgOnGvPGyJdwi3rhmUtIO1ICoxLK6IgHTe4b0zifVtIfjmnYHxCRnOOW_fpfb50D1qp8r5DQAwbhVjdidFvBcHgC4cFFUowmheoHVBg=s174-w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: CÁRDIGAN DE PUNTO RALPH LAUREN CON CREMALLERA (+6 COLORES)</i></b>
