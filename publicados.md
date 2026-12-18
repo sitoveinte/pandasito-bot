@@ -2061,3 +2061,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-azFoB4gsrabxujl0sB-WfSM_Tz2N
 🛒 <a href="https://usfans.com/product/1/976648497807?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-axttCUpYi6YoEJP5JKNUyi0LrjXGtIt3YBcXZa9Iz7svZ8lT42BMm_4Yg6ZrhYqLzX_VKctGks98DwcQoqO4cY0G5_mTLdZcqTgI7NN01mip-rIicO8NZb83fLD3WHai_TG9UT2tKMqtdUnH_wHZTJ2wBr5eiqQDGjaP-k=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CP COMPANY</i></b>
+💶 <b><i>PRECIO: 11€</i></b>
+🛒 <a href="https://usfans.com/product/1/996760298160?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-aw1exr6CXnunqB-hamYtvAjFtaN0Tu6jex8OPoyabfeVXf0W6LQbc-yyyJODXDpvIwZjQvxVwGq-WNyt9nNeMH5kOz_nWBmI5MQBIVbfNrdD8h4kS4BNryn5Sd7MP3R8rGzPhaA6HS9OFQ47HrzDJ3TmFdTOD_rYClGw1E=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CORTAVIENTOS NIKE</i></b>
+💶 <b><i>PRECIO: 10€</i></b>
+🛒 <a href="https://usfans.com/product/1/1052122839510?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWkOc_JjXVAN3spKJoE6GWoIttFNiFmPUQ4adpvIoRynEF9nzncHfLlSvDML5mtOL3B4XwEttlYpaPguWdMLlIuRz_dmfcxzOkvkM-mgjquhHwNRp_6iUQljxJS4FnN66WDHki9uGCvBU55x-qzLEP5IfjXH7SL=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES DE PUNTO Y2K / GÓTICOS (+40 MODELOS)</i></b>
+💶 <b><i>PRECIO: 9€</i></b>
+🛒 <a href="https://usfans.com/product/1/1045596407782?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
