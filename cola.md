@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXA9QMWfSouLw-BtBO4VRcO-F4bBVoAPK-Dnikga3QmvDwvk-u5hpVqt48yBtCG2YuZ3It9WSFq6V3qodj6Y5MtExLmMX449yG1sj-ONB0VOWf5PLE8XkSY9LAccS7QMeEdI3JbPN9r4SEoG2K2d3ycD1tzEzZXnOYzwoIc=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES SCUFFERS BORDADOS</i></b>
-💶 <b><i>PRECIO: 15€</i></b>
-🛒 <a href="https://usfans.com/product/3/7871997553?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVRCMJtY5Of_WqubHIiHW60c1-2Y7Fpfks7FZ753Eja9s-4Wlxq08wqBIv0hos4vaEHbrDadyF7ecourMZ7PHQ31NaHx7sXthFK-9EZblQqBqCfOWf4bqD7REGxanHjFovgW1-fMnKSyTqYSiyHq8IrHgGpQs8=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES CON CREMALLERA VALE (+50 MODELOS)</i></b>
-💶 <b><i>PRECIO: 11-27€</i></b>
-🛒 <a href="https://usfans.com/product/1/986919419756?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xX2l6R0pL2QHKSaDVCedzYVb03hKv36jVyo_NazDuvJr0PApaEwHPehbUeUP1dt-NcQPXIzAoSEq9WGWPjX603_Cz1AA2A5PJdTJPnS0_B_Xp5V2jzYuf_fVhuHSVaeuH0yj_g6d7oK-G9ZloOtoEFAF7bhVwkekrMSrA1-RlI=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES AMI CON LOGO DE CORAZÓN</i></b>
-💶 <b><i>PRECIO: 28€</i></b>
-🛒 <a href="https://usfans.com/product/3/7277555975?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWl_KkjNnfPC7C-w-gLUcm79ybO-8p9RXVd2kmcUF-68i1SDif-11dUWhnc8yLDOoVYC8Q3zg90ozRJDxeZEgs0Wg32P2FR3A5QvIJ4LsWFgolsXeIAEPyPfjldS22qPt5nZtJchmm2rpst3k8OgdJzK9aJF4CibCgOsW0Q=s187-w187-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE SYNAWORLD DE NEOPRENO</i></b>
