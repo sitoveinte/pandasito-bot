@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWEw21TqWTW6hXkLflcw8D0TniE90saLH5Kmk5x_JiERsnA8BBE3WK3fJU8KY_vs59MhBJHSF0BvZMIS6WYxkDN5ZQVONiAbh6m4qveFP4ksIQSMvcp9UQq__KPB9JGUKBPP8PchmMfN3Z2v0J7Z4ncXgsKZ-F6_OxeoTro1Q=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS CON CREMALLERA Y CAPUCHA (+40 MODELOS)</i></b>
-💶 <b><i>PRECIO: 30-61€</i></b>
-🛒 <a href="https://usfans.com/product/3/7687372058?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVI86WiWKz79iVsCPNp9Qw8sQOqDOXIm6H6EqSjjbVgeSSfAI1KiV5KSYfFxSkCoDymx8sIYsh1dAqbxpPboomxRdVxW19lhIEHp-nOm6lHG8Ut_SmZUlZa2PyNAFwWFZwgdZpoCoFMQWrCAGkbG2a1zDHcXuk3Gy6DqpuirVw=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETAS PAISLEY MEDIA CREMALLERA CON CAPUCHA (+6 COLORES)</i></b>
-💶 <b><i>PRECIO: 62-66€</i></b>
-🛒 <a href="https://usfans.com/product/3/7885002216?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWAhkfVc14nkiHNIjZVBVDCVElkPXdo_QeCit3_yIuwY0JFgWF9xStGyyQn-SeylXZ5E3LELia4o_23URs-TyCfFRxn40UHY2qzklYtnr7DiddUPrQa1VZ00CI2HqeTAzpfCsmEljvOgx359opFYmHnIFxlGfhWg30j=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERA CREMALLERA RALPH LAUREN EAGLEMADE</i></b>
-💶 <b><i>PRECIO: 35€</i></b>
-🛒 <a href="https://usfans.com/product/3/7847512245?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXA9QMWfSouLw-BtBO4VRcO-F4bBVoAPK-Dnikga3QmvDwvk-u5hpVqt48yBtCG2YuZ3It9WSFq6V3qodj6Y5MtExLmMX449yG1sj-ONB0VOWf5PLE8XkSY9LAccS7QMeEdI3JbPN9r4SEoG2K2d3ycD1tzEzZXnOYzwoIc=s174-w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES SCUFFERS BORDADOS</i></b>
