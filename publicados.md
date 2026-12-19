@@ -2109,3 +2109,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-azoSFc0L93DaXYjQwWfXK_EyH7Yl
 🛒 <a href="https://usfans.com/product/1/1043405745016?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUkPzv21zuIBwZEjpaRidn7fwhWBboAJvid8okRvcoJ5QaekipsbAskgOnGvPGyJdwi3rhmUtIO1ICoxLK6IgHTe4b0zifVtIfjmnYHxCRnOOW_fpfb50D1qp8r5DQAwbhVjdidFvBcHgC4cFFUowmheoHVBg=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CÁRDIGAN DE PUNTO RALPH LAUREN CON CREMALLERA (+6 COLORES)</i></b>
+💶 <b><i>PRECIO: 18€</i></b>
+🛒 <a href="https://usfans.com/product/1/1054978570417?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUqKCR0cWaTWfu3t505Nt9DDksdFkHdMabUVSC_dBl7qvjCPUYWfLskDo0HxhIoVyff-rxJOqkzMYJTRiSpA74V0QDZSzeLCXgXY3zZBOsSYUm_xSRbHekmTEEqWp37mbiTymq7T7AkETePMiG4EkHbEzsoCJcYmmDdrQEt=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES DE OCHOS RALPH LAUREN MEDIA CREMALLERA (+6 COLORES)</i></b>
+💶 <b><i>PRECIO: 29€</i></b>
+🛒 <a href="https://usfans.com/product/3/7722894376?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUYBLc-u4bZ3IqZOGS8zTiP30ja_vYr5Voy8F2icVVQzAYIazMqJQhcifZIv_A7hJ99wx3rAmzouZpkwENQ0YWa67ZX0MBD-8PiGxwhle-8cWJ90hG0qmipVxquSIV890E4-CB2BBfeD3FcJKPrqS4l0XtnfeA4yk72mpWuHnk=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS MEDIA CREMALLERA (+7 COLORES)</i></b>
+💶 <b><i>PRECIO: 35€</i></b>
+🛒 <a href="https://usfans.com/product/3/7571951472?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
