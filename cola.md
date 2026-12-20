@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWl_KkjNnfPC7C-w-gLUcm79ybO-8p9RXVd2kmcUF-68i1SDif-11dUWhnc8yLDOoVYC8Q3zg90ozRJDxeZEgs0Wg32P2FR3A5QvIJ4LsWFgolsXeIAEPyPfjldS22qPt5nZtJchmm2rpst3k8OgdJzK9aJF4CibCgOsW0Q=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE SYNAWORLD DE NEOPRENO</i></b>
-💶 <b><i>PRECIO: 40€</i></b>
-🛒 <a href="https://usfans.com/product/3/7626905056?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXoNoET0GTqFpyWwzeCBB04b-dLpekLOfG0INUpldI_pTlL290SroZbUvYdnwF_D01YRoKceMBdB5zbKANkevyG_t7PucFhenQ73OrjEDKKfxcvqsC6FZWRMl-bTvAqk0BdSkUKejJ619wPC3sC81UCKljQ3W566QuK45VV=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE CARHARTT</i></b>
-💶 <b><i>PRECIO: 30€</i></b>
-🛒 <a href="https://usfans.com/product/3/7566842113?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXReL6b_huBuLZbVeAWP3bMBcFUJif635nDtD3eVjeIJTLDxentBumxkv3MDIbQie_Bis22l1S3ZP2v1bsTofl8YRjrDfrGG1oIs-pszwnReab-qfS-cIKNbtnI7ndAV9jCY-kYpvUnDmCXUqCF78PdwA3a2soYFyVc5n8lOvQ=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERA GRÁFICA PATA</i></b>
-💶 <b><i>PRECIO: 32€</i></b>
-🛒 <a href="https://usfans.com/product/3/7880234273?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xW6vQ1830DMn1_Ftswg_bphyW-_vASlQ-QGLKaY6DYW_Twl6j76xYFBjSjcNT8Lu5VumAcCJcZRWJRJpP18L-CnEElaDI6BNThBUUaBLHwCEqRrjnECxUXYhLcXovy_i6ShXM65BNxhbxvez6EEL1i66wSSDnPeSVtHxeVz=s174-w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE Y2K</i></b>
