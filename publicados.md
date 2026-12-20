@@ -2229,3 +2229,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xV0K43caC4aJOQEQE6hS_kBg7
 🛒 <a href="https://usfans.com/product/3/7546148914?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU-rScwkZG40FoDxguzpHXWcX2rBUoL4vcQkFFCQWFyhdppXZM-y34vlpmAj8SVmBNdXfbYtm2tf68U8tdPlNdbnvtU_wK8--DsfIzpSrAcI95U0Unj6JEfrfSrN9MVLvmRXOG22zktE8A0JazUtqEAWgswWWzVKFGhOqmjqJ8=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE ERD</i></b>
+💶 <b><i>PRECIO: 26-41€</i></b>
+🛒 <a href="https://usfans.com/product/3/7521666851?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUjNykobNT89lFpZRH9s2gYrlsO_hznb-_fyetkHn-DbnaGv7Sl9swAuBWKMV8QjQHodiS6AW97A-PSzp1pq-00wlzGM-UmFVVorwtl1BRziMrJDs9dh4XpY1slTiwT7kGqdDdRiBr14rO7zSSpxg2IncKol67OdgjrXRz0=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTER MAISON MARGIELA</i></b>
+💶 <b><i>PRECIO: 28€</i></b>
+🛒 <a href="https://usfans.com/product/3/7880177087?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUMU8RcVJR3BJyo7iE01FB-Xp5bemhaGsDjQd8jvHf9hHsfjgTwKzH8AtD8OyJOaq1SDcmrUSqcSk1a3N5nokZkPaznfQXQiDocyZQ0bkKYkoxqfbproLfQY30ie_l26UrCqrmbqjFkzinoP3dnHU49NL3u_jfl7A=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERA DESTROYED ESTRELLA ROJA</i></b>
+💶 <b><i>PRECIO: 35€</i></b>
+🛒 <a href="https://usfans.com/product/3/7740280121?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
