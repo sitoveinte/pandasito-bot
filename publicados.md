@@ -2205,3 +2205,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXReL6b_huBuLZbVeAWP3bMBc
 🛒 <a href="https://usfans.com/product/3/7880234273?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xW6vQ1830DMn1_Ftswg_bphyW-_vASlQ-QGLKaY6DYW_Twl6j76xYFBjSjcNT8Lu5VumAcCJcZRWJRJpP18L-CnEElaDI6BNThBUUaBLHwCEqRrjnECxUXYhLcXovy_i6ShXM65BNxhbxvez6EEL1i66wSSDnPeSVtHxeVz=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE Y2K</i></b>
+💶 <b><i>PRECIO: 30€</i></b>
+🛒 <a href="https://usfans.com/product/3/7880208669?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUQ2Ju_-BbJxuwtvLWr9HEVMOHvc248RCEz_buEUBhURubQef5oVEKe6YFJ4Im195uLdc1F0p8DAmNiePMStFf5GxJQkozxtjEIBwYdvWuYVjRzMrQn15mf7Rxnktfqxrvfe__D4vc49j5wZpGNSXTRBbq9E4f9RQvdBSv5uQ=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE ESTILO KANYE</i></b>
+💶 <b><i>PRECIO: 41-44€</i></b>
+🛒 <a href="https://usfans.com/product/3/7643689535?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xV0K43caC4aJOQEQE6hS_kBg7Is8X_pm_FyYh1PB8yUMCFFLIbO27xEIc5_kdulz5O1QhSPRUBm0DozqUgB95BLJUbiBKr1mVLqus0xJYK4v9j9SqNspAcrXMSf6NLuw2HcyIooUlEJ-fJp_L8YtVb4oiiWsMwDAd9Ns7Zy=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE CON CREMALLERA CHROME HEARTS</i></b>
+💶 <b><i>PRECIO: 32-42€</i></b>
+🛒 <a href="https://usfans.com/product/3/7546148914?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
