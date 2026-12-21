@@ -2253,3 +2253,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUMU8RcVJR3BJyo7iE01FB-Xp
 🛒 <a href="https://usfans.com/product/3/7740280121?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWCsye32t6gMeViA5-DTq67A-c8Xb5xjDI_fsDmL3NmCNP6UPGJs-pE1Uyqxmgq6-kSXSuJrgw4vgYM9Q2DSCqziO8NezONU9kYkldX0nFocq_1-KCmCINYa5tq68flV7YURT_pXJpf6OKes2Wi89EkJ15kgWYF=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIE BLOSSOM</i></b>
+💶 <b><i>PRECIO: 32€</i></b>
+🛒 <a href="https://usfans.com/product/3/7838033888?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU7bFMjzjJYTQ1wemTTxZjN8sPM8fXqgQR0v9LibmvJ9I3WL0_tIwlSo3dIq4Z1roEYPq5W5LotXsv9As4wEfmxx33NSjTt39djQgEuEuJ07XlzSOVcPcrtdn9JI4KRvsAaF4Cg47V68SqQzfea_9Achnl9H79HGYAqwYmqtj0=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES SCUFFERS (+10 MODELOS)</i></b>
+💶 <b><i>PRECIO: 12-13€</i></b>
+🛒 <a href="https://usfans.com/product/3/7870298483?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUaZPcA56FE4zqUHOgyAsKB8QX7Zzr1-medCzwJGzIzCw4USJvXFDNnLKBiTgvDg5ffhDXb4w6pEFmK9w4UjMj2OBBPdn79ICgM9vd977eP8WgZlHqac6TJAwgzrO7g1VT9XGcIjBXN1ZuoI8jN8lOiWUTW0qLB=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES, CONJUNTOS Y CAMISETAS MERTRA (+70 MODELOS)</i></b>
+💶 <b><i>PRECIO: 7-45€</i></b>
+🛒 <a href="https://usfans.com/product/1/1033585359926?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
