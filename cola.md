@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWdhKg04lY6g_wGbf8PUwNIrYCzh-BCyvs_lQDPAlCIEhaYU1nQ60kQ7yJn5LHe_i51iGq3ZlfZA43hGxwvXi6HdwJpPh_t8LI99qkzTKrHynC-2b5p5K8oQgXPV5xP4EDhJwI3Ev-qXA_zk9V2tkWGkTXzFCOT=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES Y SUDADERAS ENFANTS RICHES DÉPRIMÉS (+80 MODELOS)</i></b>
-💶 <b><i>PRECIO: 14-33€</i></b>
-🛒 <a href="https://usfans.com/product/1/1083240113390?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUqMbmFRy-0UR5Sgp1nSD-DWPahlLs2XSNrubFw9P3csUpNt1hfrYLUD6SVUMzqhadFt6zx8crNWN0qJo_4JjEXziligRyj_jBFJemgGEPyD_D83bOme4U3WhdYh-MX-L0OeBneln9Ae8bFDhUcjdnWE_IY6ow=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS CON CREMALLERA ACNE STUDIOS</i></b>
-💶 <b><i>PRECIO: 21€</i></b>
-🛒 <a href="https://usfans.com/product/1/977181467850?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWHMqARfiw3yuZ8VJyXO8DrFKZrHVj6C6BBr1IjKvfaPcssGXou_ymk5GLYrwNNYG7J0UTg_YUI66i33vIs0MGfjXi26QWIkzJsC_D9Nzm9Q249z9r0lOAif1vEJpNlvcOTbQr6MZxrZiDCgut3oGwOXqcW3rE=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: FORRO POLAR PATAGONIA R1 MEDIA CREMALLERA (+10 MODELOS)</i></b>
-💶 <b><i>PRECIO: 13€</i></b>
-🛒 <a href="https://usfans.com/product/1/1081588927023?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayNVRmzwXhzpebxfnqhiZTKuwf5UP-ssnLWkoMLexb2klgT7Pbo3YAHz_OuTnNHvSBbxDuT2Nia0shbbheE6k6I-5UqojIbtd42Z_eLz20XzrbC0Wq3MiCZjEHA6QPM0s7tvPygkrQCTaM9hV16Jj5-PmNAQIFuKkpW7R8=w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CP COMPANY</i></b>
