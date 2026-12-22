@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayNVRmzwXhzpebxfnqhiZTKuwf5UP-ssnLWkoMLexb2klgT7Pbo3YAHz_OuTnNHvSBbxDuT2Nia0shbbheE6k6I-5UqojIbtd42Z_eLz20XzrbC0Wq3MiCZjEHA6QPM0s7tvPygkrQCTaM9hV16Jj5-PmNAQIFuKkpW7R8=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES CP COMPANY</i></b>
-💶 <b><i>PRECIO: 10€</i></b>
-🛒 <a href="https://usfans.com/product/1/1063698463132?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azPjtehXdge8AT5CnNDjYBYS8aZid9PbqMbpyQG1VTASohiHdLDHHwPMKl07J-GBxRViFYMDNtNe03THqhT-YvyOdqvcEG67TGlPPq_-KU1enPzvsl-AEbNTVilmkomRpzYlwRy3ypiSWRDZ6B6oN3BnnI5jt5CwKPPf6Q=w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CORTAVIENTOS NORTH FACE</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/3/7801479860?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-ay_9jdDKC0fOHETMy0izOzhhvL_ARRF49k7-NbSuUhgaqbMZuCFEmxR1ZDSQHEm8-b98nVTqW6VbOHrQurfCYlmEt3zI26VvrSNYiPKOYG3H_0wYps45_sdU9_cOLN5ttEB0ZY_nVjgCm8NOoJOzH0vpLFG03_KUWo7usk=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETAS DE PANA CARHARTT</i></b>
-💶 <b><i>PRECIO: 21€</i></b>
-🛒 <a href="https://usfans.com/product/1/1065290600313?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-azXTxDKrM8IdfXrxi761uszbLaf89hew4lBzGdbXruzayWdZKqF1UZr0Rw9aMNhaDD7UUGP4WnUNs_3ejxLj-vN7_pnuGgfecPVRV-nkaZtmLygt-6LFGKJ7slDyo4Mre6p-SliN_x_ZdGUcCtdlj-2eSps3AuOubX-z8k=w187-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETAS/SUDADERAS VALLEY</i></b>
