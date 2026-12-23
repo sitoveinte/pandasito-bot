@@ -2373,3 +2373,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-azmF6PtRQF7KUFjNAVcNn6Uad9Eb
 🛒 <a href="https://usfans.com/product/1/969848928783?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xW3BXodhPsMDL6Z0zlKBDpgUSBIqd-p_32XeLOo_ura0Nn0COhBjuFrqvDpUuBvYW7-UL9VLnJsOwSV_7SR7IBrkHli9vkOlkca1nINuyN-NzX6XVnOMo-MauvUA1enGwM7X4cQTjDQoOeNjtt6vf3z9nco1zU=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS GODSPEED (+20 MODELOS)</i></b>
+💶 <b><i>PRECIO: 17-19€</i></b>
+🛒 <a href="https://usfans.com/product/1/930283601319?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUo3cCn9fS4BUWMvC8LRm0seO5aYkxjyABPa1yEBVMFHFXu78t35mAKGMUOHRfgfpvwpeJ5bNo7bRIQht3OD-PmycH75kO2Scke9xl8ZQt0ZMVmVaWk85mBV5e5rsULHUOcG5nqCrxrXXUIbBzGFv2XKtZKCfMIW-OqF9kZTQo=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS RHUDE (+30 MODELOS)</i></b>
+💶 <b><i>PRECIO: 16€</i></b>
+🛒 <a href="https://usfans.com/product/3/7875400640?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUFlMMdCPyWoRwLr-jqGAlIPjTEGW-EIdTZ5CJQf7JswhKPzRZEWspN9dFLvkgAWoBzzSdos2tJEkB70s7P9dnpldroVEWOgTidDqpcoIF1NAZc1zopoIR8cT3tOIGp-0k-mb_oR43UwweOziBKr9Gm3C91gK28=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS MAISON MARGIELA MM6 (+40 MODELOS)</i></b>
+💶 <b><i>PRECIO: 11-18€</i></b>
+🛒 <a href="https://usfans.com/product/1/1001034214305?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
