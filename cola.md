@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVYeLTovGpHXp2KoRpVw1EIt290Rh4favDWS9fAcmFXFkUeYR0_Gw1lqqbOzrRoXPf_jcWBDScq-bRKvY8fOgqiYkbnXANZrR4gVky8YIzUrw2sa9qPGtJF8KG365QimvMf3Nlp9xuIp4yQFqSq1MWLnvixRUge=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES CON CREMALLERA MAISON MARGIELA MM6 (+30 MODELOS)</i></b>
-💶 <b><i>PRECIO: 12-17€</i></b>
-🛒 <a href="https://usfans.com/product/1/975044829356?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xW9rFB1SY_yaCVKxj-ZoZux8LU-tN6TDFSJclm6yTOziHUu70Mphh8Tx9XvZqu64Obi2RMqb45hIuyymjOcVFOajI8iO2IAWC0zVdRbubTWtaio8z-GURwk718jXYWU02rbw4VqDBNZ-BwmNYZd3WTE5yHx2n8bJkZzaHf9D00=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES MAISON MARGIELA MM6 (+40 MODELOS)</i></b>
-💶 <b><i>PRECIO: 22-26€</i></b>
-🛒 <a href="https://usfans.com/product/3/7872292086?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVBaPuMxktjTtGzROgFbqAbO9IpuDga8_rc-Wcjyy5_h-LLmYt-6unyhSvwFkl_EUjNzQ5iM8qq4J71olKJAuR9k2wcF8KZ7Q_Fq3jvrf4CFJRl1YH7q_RPRn4qqs-tUdyzpKw_9bKduFFUQIC3AfGdENGVUm6f9mQ37oQa=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES SCUFFERS (+80 MODELOS)</i></b>
-💶 <b><i>PRECIO: 11€</i></b>
-🛒 <a href="https://usfans.com/product/3/7885382234?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUfNHCy6m7MxdQJoxRfkvCibAbIeVI1URkZ6Q3MJAzK9d0e7mI8Ceacr7z5_2Q-HX2X3ZDnpqHnWrSbKLbsH46Lo1wht6sMr5eqxbbLReDREn8ypF-INa9PYSDlQ_93oDNMOg38wjZqPnRO8tMkhYTL6MUWYtcl=s174-w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES SATOSHI NAKAMOTO (+2 COLORES)</i></b>
