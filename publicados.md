@@ -2421,3 +2421,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVBaPuMxktjTtGzROgFbqAbO9
 🛒 <a href="https://usfans.com/product/3/7885382234?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUfNHCy6m7MxdQJoxRfkvCibAbIeVI1URkZ6Q3MJAzK9d0e7mI8Ceacr7z5_2Q-HX2X3ZDnpqHnWrSbKLbsH46Lo1wht6sMr5eqxbbLReDREn8ypF-INa9PYSDlQ_93oDNMOg38wjZqPnRO8tMkhYTL6MUWYtcl=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES SATOSHI NAKAMOTO (+2 COLORES)</i></b>
+💶 <b><i>PRECIO: 21€</i></b>
+🛒 <a href="https://usfans.com/product/1/1069262595416?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWTJPTfCYOl-Iu4EoWqYdeq0q3TO1Vq6-lI1v0HMsNfSkhJhCOePaM-lCV1ewUUa2IxHt_cAY63i8Jzvb5hcHdV5Hb5LthnWlFaHRZ57XWTVOaCKcWwNVzzWNa_LNpbzm9JImNoP5P8V_qfuOmS5X2OwbKJMG5GBHbixhN-9uU=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES DE PUNTO RALPH LAUREN CUELLO POLO (+40 MODELOS)</i></b>
+💶 <b><i>PRECIO: 19-42€</i></b>
+🛒 <a href="https://usfans.com/product/3/7876306230?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUw69JJmi6KV9VEhi68gJRDll2nYcbsoqd9r9HIbw0F5lU1Z2vaAi_KurzK3yJWeHr0tfC114tNrdiu_6KWjwTnd3hvOEp4TouQBu-Kq06EwNKh3FlVWNuMalaNvr2U3o7DN0vJHHfpQ-sMxuf4OyVl9vb1wTlt=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES RALPH LAUREN BANDERA (+3 COLORES)</i></b>
+💶 <b><i>PRECIO: 16€</i></b>
+🛒 <a href="https://usfans.com/product/1/998020156823?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
