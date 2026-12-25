@@ -2469,3 +2469,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVchVW1i6OocGMt2cq0-IoM13
 🛒 <a href="https://usfans.com/product/1/1084847568488?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVoK-rChD_5PAfmIRRFmLopJPHCN8Bx6V2umReCiZ7CXX2JCRpda50T087HNXGRlfI47Ei7C2vFYcSD7qUsDxy53EomlTexEjNC_cYBcT-b4DRWPojaFO-xuwTjA68F1ZXJ2nGhqoMEtWztWjZAVTUSJjqGBrI=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES COLD CULTURE ALGODÓN (+5 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1081882983398?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVlli_TOaNQyUN2YgfDHFgidvW27gthwjkwLeIpVhC-yNLbxPLjUOVAKa2bxwRoUKcbHMnW0AAzaLencW6Hmek2fZgWaAPYb7EVPVzKwGcbasfDyELiFRQWWJQIcrWo6MHfHFUptoNkp8gCHmJFZGBsD0Fznrk=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES COLD CULTURE ALGODÓN (+6 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1083824221190?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVf2f4LYHBTGLDQLQnVF9IgxuSYRBmWnvNUfWAbpMWGnkc7QPJURUPixhyIcwfnA-WVr50XPiyqkyiQtmKjtZflNkb_zgCv3nPddTzvIh6fPMeU6SBIScXnTXDJi0930NUBpij3wcvrkNKMTyXWLT2fqurNpgo=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES COLD CULTURE ALGODÓN (+5 MODELOS)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1084845496676?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
