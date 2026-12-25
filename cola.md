@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xV2fx4o9wqDZg_ZboaL9uskaiEAs9RSxw_SPXikoNQiqpMkQCGjy6cyW9qBhLqL0gbsqyr7G6AGE54JzONrheWEEzvcYA2TQMfjfwT6cvyS2YsLHj5rBbqJ_sHGHEKM8RwQr1R8jAkHzkUsWmKf49x-iiee_EY=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES COLD CULTURE (+8 MODELOS)</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/1/1083874021054?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWLMAx9lsJFErKwpYkM4jWza_WAthHJjNUjq7tgqEOKFhmsFwwHxilSpT1C5HEhSZrteTcJjDoJWK4ZmCtrtuix0Jdgv436xOakpRFdWCdtddb0BUnk4_4We9LvFWX-xfxDIUc4V8GVpOCEwpWiAY8mp7Ra_IY=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY COLD CULTURE (+5 COLORES)</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/1/1082778650377?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVchVW1i6OocGMt2cq0-IoM13uAtpqK8e4g4IewkLZWI3cK-kGIFm0zPw9CjAt-Kzx2RJ9vYqrCJ5eMTBV9cWJYxctHZxrhAYVzUiQInfBEVSgxKWnnzzDhpimoLv_9Nac5y0LSjJKR2m0AKmBG99yfpX7slQ=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY GRUESAS COLD CULTURE (+7 COLORES)</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/1/1084847568488?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVoK-rChD_5PAfmIRRFmLopJPHCN8Bx6V2umReCiZ7CXX2JCRpda50T087HNXGRlfI47Ei7C2vFYcSD7qUsDxy53EomlTexEjNC_cYBcT-b4DRWPojaFO-xuwTjA68F1ZXJ2nGhqoMEtWztWjZAVTUSJjqGBrI=s174-w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES COLD CULTURE ALGODÓN (+5 COLORES)</i></b>
