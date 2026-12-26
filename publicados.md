@@ -2541,3 +2541,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWQfXue4lgMXtH0a6EixjF8eR
 🛒 <a href="https://usfans.com/product/1/1085205796153?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xX64Fmb4wuKuf8WLC5tGbk8B7nlZGTl2AIA-OWbTOjwHuNwzUKRPnmDAO6EZr9UKVhavnwHqyTuzwpzgM02NmoMI_2cMaKAa2HYMM31_twijD3Dem2YVYoVjhJX8q3grVmPHiy3EsKqqNBjrWPbB-Kw-AiHKmo=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY EME STUDIOS (+4 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1082236043252?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUSSQsvQgpAkZRZrgBrEO0lnn9NjhFLFNqCY_R-L3C8tDc2wBGGm-i_Dktx0NwF6esCX1Ip6MN4rvMw3Rq4qhTLJbOu8KSUCrjBHnhBPSFIMq9NyGC_TCSnIi7CEfpGChQtWlsJvo62Tw-tBGqJfPAoFggJvYE=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES EME STUDIOS 100% ALGODÓN (+3 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1082226003341?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU6XSQ-LFaMEkAVpCBTKAUu6Vae1eBQVE8MGqYgZGrDz0KVeorcRg3PxPG_oyuRlxYjAGHbaa8vt1J1zaF-BErSrLvUikm_HHGC0oGxerTP5CBOdm-KVhxCoGOJIjUGz1wj8hjoozcogszGYS6fgrDFjq7Ex1g=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY OVERSIZE EME STUDIOS (+4 COLORES)</i></b>
+💶 <b><i>PRECIO: 18€</i></b>
+🛒 <a href="https://usfans.com/product/1/1085156472793?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
