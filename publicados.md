@@ -2517,3 +2517,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU2YBdIXwLW7BTMPanxjehzro
 🛒 <a href="https://usfans.com/product/1/1084454125821?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXxwfumFbf2j9D9qYvGHW6zi_e9r8D_BfgxIRMFYTeHXk14Fk7D-Nu0P1Fgd0Xv3Bz31jD2F2MiMr8nrzf2idOCg9hn_0-r_uSyOtW9-AmZvKT9g1IR8XthrQCFYzDKtqNW2hiZbFj7WDjTDqHrH70uxTx7W80=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY GRUESAS SCUFFERS (+9 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1085466064893?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVK41z_QfH6qgwd63u08aWHh7WsysaVhylOS_s66o1r_6tKZfG9dv4rJwF6jzi-ORvinYpZbFXO9ljnJ6gE1z4mA5bIcYijgHxyHmZeiqR6aqQOlN8O0_tSxi3ENpy3tpXAgwiaxzJp0RAKa8zAlugF_BjWRH0=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS MONCLER (+50 MODELOS)</i></b>
+💶 <b><i>PRECIO: 12€</i></b>
+🛒 <a href="https://usfans.com/product/1/1079735181735?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWQfXue4lgMXtH0a6EixjF8eRLeJtOZ1FsET_yR5eLHbFptDkba5pse2UrA8QzsGnU7lxdpNjG-kCCf5zSsN_kWrccJrff9-fsUzKyLRA6Co0bSUhhL8gVTtHZm3yIXByy9prJFtLv7ScX5FR2OI0bOFSgpWXo=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES EME STUDIOS ALGODÓN (+3 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1085205796153?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
