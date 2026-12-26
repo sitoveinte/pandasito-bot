@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXNjlfcLqd4gwuLphkk-VnPOX7B8Z01jJam_DpW6LlJfD0gWXbrFF0PHNzaPYPeKrxlVCUhp0u5k8JuWWA8EgfDF_iZnkQKTuhkakkM_ppOM1MwPhpVe3gnmUH_ler_cRMotHuMruU5N4kntdmPJkxDkAnpFAw=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES COLD CULTURE ALGODÓN (+6 MODELOS)</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/1/1081879627764?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUqoTtXG491tBrc9X0wIuOzVoWYNVGtfhRv60kDWUeriHaofMinwnD8C6fKvDjZCyAVCtfg_N4ihOBoNQ7xM4lq8cgF1lnvdA6WKfVdOCdUm-C8LmMhhgPPTU4Az9oAuQsIDRrwmfrZjVF2f21-_Uu0C9UIPg=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY SCUFFERS (+4 COLORES)</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/1/1085492944164?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU2YBdIXwLW7BTMPanxjehzroUCEecz2U0_ERkU2aT8NRI0lvB9GPdScC_7kzOPPlwBDQ1LkkL3u8BmyEAKeUS32Ya0l8kE5ZVPYurynOijv_yyKoUGEQqmVUrF3ORuwXsmQD7tMdQa0lKJZU22lAX3yP7rYTE=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY OVERSIZE SCUFFERS (+8 COLORES)</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/1/1084454125821?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xXxwfumFbf2j9D9qYvGHW6zi_e9r8D_BfgxIRMFYTeHXk14Fk7D-Nu0P1Fgd0Xv3Bz31jD2F2MiMr8nrzf2idOCg9hn_0-r_uSyOtW9-AmZvKT9g1IR8XthrQCFYzDKtqNW2hiZbFj7WDjTDqHrH70uxTx7W80=s174-w174-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY GRUESAS SCUFFERS (+9 COLORES)</i></b>
