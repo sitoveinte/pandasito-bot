@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUMScMBH1viXGzD4mjnCXE5GFMIMl65_7WDj1A5tEg1AfCC4HKbJFUGWJPhsJysMZZ2c4G4s_oZ1qBpWIs0A1mGYPmGEH7J4z9MYZqhmJbdWkO9YzuGhhNgt0tzvb-bTFgPPS5cbk1dy7y8KDXoGvE40Nllp7U4gAXtVMWElQw=s174-w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES RALPH LAUREN EN PICO (+12 COLORES)</i></b>
-💶 <b><i>PRECIO: 16€</i></b>
-🛒 <a href="https://usfans.com/product/3/7785963884?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xV6QPssyyu936pE4Sh5nvhr5w7EA7dqVePVIgnSZUBz5xByMyCnPnZ5sI7gGWWkk3Nu8YJdCEdqtK4pnyeKdu2xZAFsCtRlksYP8U9FSVRgsMMl9RL8KtANkQOd0zxXd_N57BdC8sslqh5A1tXVCIO4ELAfRw=s187-w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES CON LOGO PEQUEÑO EN EL PECHO (+40 MODELOS)</i></b>
-💶 <b><i>PRECIO: 14-53€</i></b>
-🛒 <a href="https://usfans.com/product/1/1079098321081?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azAik-bc7O_LDqY6VBEaAGbj18LXMGHs54fWBsvle7MlwcYhlag3i8SDiBa5KC3aWdKclxRW4uoxBTEAVDmk12UhjQ4_uVww1fIx0FGqco6nJd9JL5smvh6JVy0UJzXnZWVrcakxpe7a6_gbfeREX5nGEsEdOESm9Jg=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS CORTOS CASABLANCA (+10 MODELOS)</i></b>
-💶 <b><i>PRECIO: 25-38€</i></b>
-🛒 <a href="https://usfans.com/product/1/959507996066?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUzHGvJ_RScXfcJGqoeIlRipbAs_0TJHy1bt3drohjc4BFl0ofRGRGoCx-gqyLTEvHxSaV2r_gjSGXiAWKCRnaW2piavQ17p0_D71Es57oafV1wrZmGMjJMh7Su_xjZg4mN2Eh94cQSbF31TQtlfay4vIYnCa_OZMIr8XPgkw=s187-w187-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS NIKE X PALACE (+3 COLORES)</i></b>
