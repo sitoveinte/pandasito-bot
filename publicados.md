@@ -2565,3 +2565,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xU6XSQ-LFaMEkAVpCBTKAUu6V
 🛒 <a href="https://usfans.com/product/1/1085156472793?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWlxBV9YxTPk11oi5MJZ8uJnfDHzbROen6DuWTHW18YuWD8GDTe9xDx5h1Q08MYBC04VTcv8AoIJSB-K3v5QM4T5PjOVTkB03v4THu4jiSZDbXq2z8FodJ17h3OlxrGxn-hSGqxizD9VVCl5oglmPpIocPKc4M=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY GRUESAS EME STUDIOS (+3 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1085202352092?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVo_8_OaZ3eTMa8_2_UppSRpYHzB_F_82abYchusoB_R0UuKmvjTFt2NWPQAWYaQgCqEs2p-5_zYLjmQG36Uerpw2NaYzLh369wBXVST_KZocciceNAK0zirrKsx6OnxGcRRjCr15zFc78yhHb_ZfvnezTRxw=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: HOODIES BOXY OVERSIZE EME STUDIOS (+5 COLORES)</i></b>
+💶 <b><i>PRECIO: 17€</i></b>
+🛒 <a href="https://usfans.com/product/1/1084134705925?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUFpzGyVCAJ2PNZcRn2wryQ6TYovSTVAei5FyRgXf9auOt2kfBuPtFxm4MoOUDcRtaZiECoiUBnfy21nhADpWnNONZ12dnOBZzPUJ28y1-ad7mLy_7LOcWT0gIoPrThj0PdMtCHz8Si0xj2eoI6wotruaXb7JRw4xV9pb_b4sc=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES Y POLOS DE PUNTO DE DISEÑADOR, MONCLER, PRADA, DIOR... (+60 MODELOS)</i></b>
+💶 <b><i>PRECIO: 22€</i></b>
+🛒 <a href="https://usfans.com/product/3/7857669192?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
