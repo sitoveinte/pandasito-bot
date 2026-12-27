@@ -2589,3 +2589,27 @@ FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUFpzGyVCAJ2PNZcRn2wryQ6T
 🛒 <a href="https://usfans.com/product/3/7857669192?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xWYdPiwPfUG38k0X7R4wd0aVqwpB8PCLgkVv3-RqN__hXzdSG0AcmoAMZoTECGyerdYZXGZb04kZaLLF-sViRRvYodew5Y9tVN-Nf_rwXLIiT5-mlHfTscuE0ckQM6m11c7il0d_Q-SeQU5yaDhgUx1P8LE6KeX3SrRKfY=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS Y CHAQUETAS CON CREMALLERA RALPH LAUREN (+20 MODELOS)</i></b>
+💶 <b><i>PRECIO: 18€</i></b>
+🛒 <a href="https://usfans.com/product/3/7801838530?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVleOIfevvF0ruqehVkl3aG-LPwB0evgZSW1gajYkj7oMxixsf6ATzgYpgdw0thuL_87yWietRIeKeoSSwLoXiFSduuGRJ25iVj9HcXOvAuAP9njvdQloLgPTpBMdrUp_O5iQNJXdNybDAs86eIaQbtejmrHNfyZI5erss=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUDADERAS LACOSTE CON CREMALLERA (+11 MODELOS)</i></b>
+💶 <b><i>PRECIO: 10€</i></b>
+🛒 <a href="https://usfans.com/product/3/7891786468?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUjMxQo4SiWb9IeQ2Gdcakz5h3lZwonSHdk5djeSY5KbfozYogPLm7eG-wcftt8OIjA7-K7oofpHeSljeyMlU67LaSlCnLx31y-zd1kKB8Qdg4YRbQX1pzt34yh0OQtfPDtyFyihfdTbnjnFqpMULbJyMoQ84NK=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES RALPH LAUREN COSIDO PICO (+8 COLORES)</i></b>
+💶 <b><i>PRECIO: 12€</i></b>
+🛒 <a href="https://usfans.com/product/1/955697615577?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
