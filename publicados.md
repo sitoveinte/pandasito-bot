@@ -2637,3 +2637,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-azAik-bc7O_LDqY6VBEaAGbj18LX
 🛒 <a href="https://usfans.com/product/1/959507996066?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xUzHGvJ_RScXfcJGqoeIlRipbAs_0TJHy1bt3drohjc4BFl0ofRGRGoCx-gqyLTEvHxSaV2r_gjSGXiAWKCRnaW2piavQ17p0_D71Es57oafV1wrZmGMjJMh7Su_xjZg4mN2Eh94cQSbF31TQtlfay4vIYnCa_OZMIr8XPgkw=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS NIKE X PALACE (+3 COLORES)</i></b>
+💶 <b><i>PRECIO: 24-26€/PIEZA</i></b>
+🛒 <a href="https://usfans.com/product/3/7799250092?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awwIAm-VTceY9AkiMEEDiwx_mMKLXziAywvRoPAC68Figb9Bz3603nP-nswY5nqn1zbMrL8Hk013xaBBmSe7LM_uelq5dKi8p3lxKUe40QruSLjjY1KDS-e99vVcACgPhC1zD7IHbHLEJ_Im5R11tFqyTse5-swlJOc=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: NIKE NOCTA TECH (+2 COLORES)</i></b>
+💶 <b><i>PRECIO: 22€</i></b>
+🛒 <a href="https://usfans.com/product/1/966426530936?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-az8U3e6EA_RabHI6UFtcVU7DfWlNIQAEdfi2hu5Q_7ddGsxW6oM5fwKLX5ReZNLGS8McuBWZIvuuYRT7kfCDdV_rhhw4yCKhbGaAbXbchNuoRPHcMC3SzB_pY6qsiFyG-tB0gtyHkrOAdZPQHMQ_Th7o7DXUWvHD3g_=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTO GUCCI NEGRO</i></b>
+💶 <b><i>PRECIO: 12€/PIEZA</i></b>
+🛒 <a href="https://usfans.com/product/1/1049935684568?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
