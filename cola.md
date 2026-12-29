@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-aweb1L7dBJDmALyxRGy3UqmYJACr_ybuX3JfoW4mUBv6HTWANnn2XYifxMww6jy53O4QHViRhVBr7bEphaXp4Md1H-LrjCrzzM7Mq4dlkQQtvr69mBBU69CliRbvwMeUdo3Vn4K0C8phMGkHFTanwOA7PX26BlK84Br5ko=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: TRACKSUIT JORDAN (+2 COLORES)</i></b>
-💶 <b><i>PRECIO: 21€</i></b>
-🛒 <a href="https://usfans.com/product/1/1033945844358?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-awFrfxh-zCA5zDhgibR6MydmQXZoXcFgGbzxIfHGM8DeUxCg208_mEekJ6BbNY0iQQXn09WzdNmhpl8gattVBJ4unJFBU_tTYhoFoLDjDVcfzxYg2GNuZH74_GxvVb2kirE3cbqaFXIS5WuZFTYEMcMtbYL2tXX8b6e=w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS CP COMPANY</i></b>
-💶 <b><i>PRECIO: 24€</i></b>
-🛒 <a href="https://usfans.com/product/1/996760298160?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayFOvwOKFYM1Kh8wUbhV5GnjzBaCLWiKDxDRbOPmwMXF1kl_p47NcWqTui6Ucrd32m3CRYsm5h8VI_4544mUtdVH0wB3sxS0usvpN8z_e3h9c9OVGyelp3bi4o4uOo1VuobEBBxfPXPbW0wtRkNUWDXq44exbUUUVqe=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: NIKE NOCTA CONJUNTO +2 COLORES</i></b>
-💶 <b><i>PRECIO: 19€</i></b>
-🛒 <a href="https://usfans.com/product/1/974685611378?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayE94yEYb4dt-NP5MDLyz3Q-NooV48cbhN4aRT-EZrstDSY0ZEmyN9IgP6sOQywmazs1JLNwdbNsGpljYJ8y0xjC5L3uWlVMTECNq3Lt8dF4wPIJQOjotAPkeXw7NM7Q3DHpvUO0ngrJQgdxQc8xJj5pSqqM7RBcop-TK4=w187-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS CORTAVIENTOS LACOSTE</i></b>

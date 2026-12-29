@@ -2661,3 +2661,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-az8U3e6EA_RabHI6UFtcVU7DfWlN
 🛒 <a href="https://usfans.com/product/1/1049935684568?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-aweb1L7dBJDmALyxRGy3UqmYJACr_ybuX3JfoW4mUBv6HTWANnn2XYifxMww6jy53O4QHViRhVBr7bEphaXp4Md1H-LrjCrzzM7Mq4dlkQQtvr69mBBU69CliRbvwMeUdo3Vn4K0C8phMGkHFTanwOA7PX26BlK84Br5ko=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: TRACKSUIT JORDAN (+2 COLORES)</i></b>
+💶 <b><i>PRECIO: 21€</i></b>
+🛒 <a href="https://usfans.com/product/1/1033945844358?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awFrfxh-zCA5zDhgibR6MydmQXZoXcFgGbzxIfHGM8DeUxCg208_mEekJ6BbNY0iQQXn09WzdNmhpl8gattVBJ4unJFBU_tTYhoFoLDjDVcfzxYg2GNuZH74_GxvVb2kirE3cbqaFXIS5WuZFTYEMcMtbYL2tXX8b6e=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS CP COMPANY</i></b>
+💶 <b><i>PRECIO: 24€</i></b>
+🛒 <a href="https://usfans.com/product/1/996760298160?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayFOvwOKFYM1Kh8wUbhV5GnjzBaCLWiKDxDRbOPmwMXF1kl_p47NcWqTui6Ucrd32m3CRYsm5h8VI_4544mUtdVH0wB3sxS0usvpN8z_e3h9c9OVGyelp3bi4o4uOo1VuobEBBxfPXPbW0wtRkNUWDXq44exbUUUVqe=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: NIKE NOCTA CONJUNTO +2 COLORES</i></b>
+💶 <b><i>PRECIO: 19€</i></b>
+🛒 <a href="https://usfans.com/product/1/974685611378?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
