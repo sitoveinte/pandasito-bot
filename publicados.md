@@ -2685,3 +2685,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayFOvwOKFYM1Kh8wUbhV5GnjzBaC
 🛒 <a href="https://usfans.com/product/1/974685611378?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayE94yEYb4dt-NP5MDLyz3Q-NooV48cbhN4aRT-EZrstDSY0ZEmyN9IgP6sOQywmazs1JLNwdbNsGpljYJ8y0xjC5L3uWlVMTECNq3Lt8dF4wPIJQOjotAPkeXw7NM7Q3DHpvUO0ngrJQgdxQc8xJj5pSqqM7RBcop-TK4=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS CORTAVIENTOS LACOSTE</i></b>
+💶 <b><i>PRECIO: 30€</i></b>
+🛒 <a href="https://usfans.com/product/1/1081838391704?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ayKSmNtcfnbEObAYxUHE2ZsOY_xjzKd3VtM7UJjqtF6Sd-9tGrOIXefm6wCbyDwu1Ztg6iHLWqfO_wEBt7dQ5W33ENuGjKABAZcMkZKg-0iSrwwYWVnqox7Qgi1Ec1RKhBRbfn0nyTimkz1swabGlwmXRzzTr-koonokpg=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETAS Y PANTALONES VINTAGE NIKE</i></b>
+💶 <b><i>PRECIO: 9-13€</i></b>
+🛒 <a href="https://usfans.com/product/1/1045539247607?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awcJ2INE9HO26O442k7uuxCGrOOmMVOiL8ifIv8iaOPFSwJIHPqjJF966reu1bP_s3uWB1bB-y38sQ9h30BMy53USpOSgVwkr1AIUT4iiPCHWa78CBvUfIAcVhUwYNMpSfY0Ro2hdvsP8fKF-kPcPP0tZ4MCpfq8TQ6kT0=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: NIKE CONJUNTO +2 COLORES</i></b>
+💶 <b><i>PRECIO: 20€</i></b>
+🛒 <a href="https://usfans.com/product/1/991468212234?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
