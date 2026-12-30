@@ -2709,3 +2709,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-awcJ2INE9HO26O442k7uuxCGrOOm
 🛒 <a href="https://usfans.com/product/1/991468212234?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVPZbB-kCWVrFkh9Oq_fIF2Q42-XpYhuudOhCmyHZx6pg1f33-_IcY5iX5TLLX4jlbG01nOR85QtKgkyVG1ujqyXUGQaE9OOYze3KgaSqT4OVBrcJ2WSVVYzPmE1uEn-6wxz7px5dmQ4Z9K-ygrzsJ9--cDPCzzbAoqizejvWs=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS CORTEIZ ALCATRAZ SUDADERA + PANTALÓN (+3 COLORES)</i></b>
+💶 <b><i>PRECIO: 19€/PIEZA</i></b>
+🛒 <a href="https://usfans.com/product/3/7878037276?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xW3BJqBjBSQmRHoX0pazhOepJXvcJGPImw-F0UQ0_x3u1XezxZehc4Y0tl9hGPCcnMiT4JE7iXna8lQxmkukdjxQPzbSPKzRKSBYpDnhOMB2aRgpC-oKcBsRbfE-y7vm4SnXVxBU6ah1y4GWSgkuiHZsFZW9sA=s174-w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS PALACE X NIKE</i></b>
+💶 <b><i>PRECIO: 29-32€/PIEZA</i></b>
+🛒 <a href="https://usfans.com/product/1/1085428668551?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://lh3.googleusercontent.com/docsubipk/AP9E6xVp_doZGx8SPZBQJzdhK77mQsesN6lYf-Selr_wESMWaWezr9na4UY0raETPO1tX0Ez6rpF0d2YMbnmfY-s2TuOll1of6y-ILhfjjnmOe86LXIzSoWuXHPv5-3BghZZhqh07BAi_I71LOmZyLBocJgwv4m46n4=s187-w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETAS, CORTAVIENTOS Y SUDADERAS SUPREME, NOCTA, PALACE... (+40 MODELOS)</i></b>
+💶 <b><i>PRECIO: 15-70€</i></b>
+🛒 <a href="https://usfans.com/product/1/1085428668551?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
