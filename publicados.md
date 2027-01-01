@@ -45,3 +45,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-awPsm79Vh7lyLLoLxE9qc7t0055K
 🛒 <a href="https://usfans.com/product/3/7508442282?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-aybHI6eD3vrvcVMnlN_v3Lqfi_e5QkGtS5B8Y_5KU8wJYa_f2cJeFr6ZfWErCWY1px7mbLCmiCHXBajQfndYtk0Q9YHPuIQ0RRKsVo-sjBz75Ic8IEDHhqYNcRWtJkQY9mdUuQBSKUGRdA2pg8USfbvUpRtpRgfZsmABBQ=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA/PANTALONES CDG</i></b>
+💶 <b><i>PRECIO: 11€</i></b>
+🛒 <a href="https://usfans.com/product/3/7521788027?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-azmQCM4Yz-nfipSldyDE0wTZ2uSPa57pCukGVEsqhCpdu1_y8Fv-miiY1-Dg_cKxHHAFESrlazXYNQmp6PmKEHAKuXnvypgQrM1SyGphPODuZDARiP2yMcAYlJWvHctRezlqWQF7IGRcR5ZEYGyzwvTNn5cpH5HMQQMudQ=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETAS Y SUDADERAS LACOSTE</i></b>
+💶 <b><i>PRECIO: 11€</i></b>
+🛒 <a href="https://usfans.com/product/3/7521819915?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax2lfl3_C7WBBsKPWI_C4QZWqmAN_SzehH76BXWqbw7X04k5-UkAkGZ8hs59qZeqdpQh0pk2dz592A00h8UeenlWPfx0H44TCtYTEpn4OUEWWA1NX6TkdZMn9E271lWsro9ddvTC25o1BYnXCCt4p3ls8QYOBKU-b-8OZo=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES RALPH LAUREN</i></b>
+💶 <b><i>PRECIO: 12€</i></b>
+🛒 <a href="https://usfans.com/product/3/7523693956?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
