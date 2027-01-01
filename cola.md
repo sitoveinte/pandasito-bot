@@ -2,30 +2,6 @@
 // Separa cada mensaje con una línea que solo tenga ---
 // Para foto: primera línea "FOTO: https://enlace-de-la-imagen.jpg" y debajo el texto.
 // Negrita <b>así</b>, enlace <a href="https://...">TEXTO</a>. Las líneas que empiezan por // no se publican.
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-azhOAQbTy4AWihP07fw9RJf7YCvn-Tjybc5KU45ImjTa4B8q_0ez3Uuu2TkMf3-uf2HiSlo9NROjrnbIJ2xgaYffSO2DGkZdW3d8ekk7IpRwJPR6DQxQlpJV41wdK-rafipEGy2UfuORrMirT61EA3VYDO-_XZzvd4gmBE=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: SUÉTERES DE PUNTO RALPH LAUREN</i></b>
-💶 <b><i>PRECIO: 16€</i></b>
-🛒 <a href="https://usfans.com/product/3/7353718392?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-axik0v082lncAD3JPjkrrmcULQeO39FWLLPhSDW0WKA0oA6OTue0GJhUopPS-QwKyfLzAmeAyjyU9P6vcMyXse42-G96X6Ti2rjmC2lBRhbsgldCdqPJ8QWaNp4WlMUPraThEL_woOFyq8tNvvwor7hbgW4uXEyLMOoHiA=w187-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTO RALPH LAUREN</i></b>
-💶 <b><i>PRECIO: 17€</i></b>
-🛒 <a href="https://usfans.com/product/3/7523727758?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
-FOTO: https://docs.google.com/sheets-images-rt/ADdU-awPsm79Vh7lyLLoLxE9qc7t0055KLa-WivM7ovip9zY7ZOLvdVWWZcIi2NKhTjKJ9e4XsXRmvWR5Z_knov9ijI4-8X7mu1ynxZb9RxHkq1TN40d7NsMxihILyv2psN-ilUnymzolVCygiaylsPFYaFWlQOgEOssdn1y=w174-h123
-🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
-🔎 <b><i>NOMBRE DEL ARTÍCULO: BOLSOS, CARTERAS Y TARJETEROS GOYARD</i></b>
-💶 <b><i>PRECIO: 4-13€</i></b>
-🛒 <a href="https://usfans.com/product/3/7508442282?ref=6T2VKE">LINK DE USFANS</a>
-
-🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
----
 FOTO: https://docs.google.com/sheets-images-rt/ADdU-aybHI6eD3vrvcVMnlN_v3Lqfi_e5QkGtS5B8Y_5KU8wJYa_f2cJeFr6ZfWErCWY1px7mbLCmiCHXBajQfndYtk0Q9YHPuIQ0RRKsVo-sjBz75Ic8IEDHhqYNcRWtJkQY9mdUuQBSKUGRdA2pg8USfbvUpRtpRgfZsmABBQ=w187-h123
 🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
 🔎 <b><i>NOMBRE DEL ARTÍCULO: CHAQUETA/PANTALONES CDG</i></b>
