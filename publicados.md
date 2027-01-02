@@ -69,3 +69,27 @@ FOTO: https://docs.google.com/sheets-images-rt/ADdU-ax2lfl3_C7WBBsKPWI_C4QZWqmAN
 🛒 <a href="https://usfans.com/product/3/7523693956?ref=6T2VKE">LINK DE USFANS</a>
 
 🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awMTddPcCvMhdCpkHNIy5XhafE1d1e-OBb5RI_5wmWgig7bnkuVdhNXQBkIeYAMVOOcJ80U-fECr4aBLgWG9--3wUggS4QHshmrb7cmIByR017rxSQ67hA1zy4YjkAEV2pchgSPgHMSge5AOeh3DU-GQs1kWFLY-7nF=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CONJUNTOS LACOSTE</i></b>
+💶 <b><i>PRECIO: 12€</i></b>
+🛒 <a href="https://usfans.com/product/3/7521807979?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awSU5_Xbuekqb6ZbnRSW2szo3I-QzBa72WIEMoX4SriAtWd1AQ2kqc0gMuxURqb0H_zJ_GDf9QxGhTVoprRJv_HFU6yYv9GIUSCCvab-cVaYLrNzqg1iUX2AxKu9I_M3oDkRJSNXyAf3dZHSeM2znSwc3233dt_0Lxh=w187-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: CANADA GOOSE ABRIGOS Y CHALECOS</i></b>
+💶 <b><i>PRECIO: 27-90€</i></b>
+🛒 <a href="https://usfans.com/product/3/7521811929?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
+---
+FOTO: https://docs.google.com/sheets-images-rt/ADdU-awkLbxRpKH5y2Qwk6oX9-AFpyb77IH-TyWwT_RIgvrpKBnB3cfWyNnOyLmHMy0FdXNRcB3BQ3lHtjbSTnJZCVRg1kjxZW48bv9bgZMx11enjGhzuBq4tP_pokzgIotXvCPmkBuUj7tAcsZ-E_WtCx9sVI756wukWNiRDjo=w174-h123
+🎖 <a href="https://docs.google.com/spreadsheets/d/1EgXJVOilSzZ4A89awTh8A6BrmhPg0Msrum-asCUZ-eE/edit?usp=sharing">PANDASITO_ SPREADSHEET</a> 🎖
+🔎 <b><i>NOMBRE DEL ARTÍCULO: DIOR B30</i></b>
+💶 <b><i>PRECIO: 35€</i></b>
+🛒 <a href="https://usfans.com/product/3/7523636198?ref=6T2VKE">LINK DE USFANS</a>
+
+🎰 <a href="https://www.usfans.com/register?ref=6T2VKE"><b>PINCHA AQUÍ Y OBTÉN 40% DE DESCUENTO EN TU PRIMER ENVÍO Y +400€ EN CUPONES</b></a> 🎰
